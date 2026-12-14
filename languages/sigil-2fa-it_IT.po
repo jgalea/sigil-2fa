@@ -1,0 +1,1477 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Sigil – Passkeys and Two-Factor Authentication 0.5.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sigil-2fa-l10n\n"
+"POT-Creation-Date: 2026-12-14T12:15:30+00:00\n"
+"PO-Revision-Date: 2026-12-14 12:00+0000\n"
+"Last-Translator: Sigil translation team\n"
+"Language-Team: it\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: sigil-2fa\n"
+
+#. Plugin Name of the plugin
+#: sigil-2fa.php
+msgid "Sigil – Passkeys and Two-Factor Authentication"
+msgstr "Sigil – Passkey e autenticazione a due fattori"
+
+#. Description of the plugin
+#: sigil-2fa.php
+msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
+msgstr "Autenticazione a due fattori per gli accessi a WordPress: passkey, app di autenticazione, codici di ripristino e codici via email, con applicazione per ruolo, supporto multisito e ripristino dell'account."
+
+#. Author of the plugin
+#: sigil-2fa.php
+msgid "Jean Galea"
+msgstr "Jean Galea"
+
+#. Author URI of the plugin
+#: sigil-2fa.php
+msgid "https://jeangalea.com"
+msgstr "https://jeangalea.com"
+
+#. translators: %s: site name
+#: includes/class-alerts.php:57
+msgid "Two-factor settings were loosened on %s"
+msgstr "Le impostazioni a due fattori sono state allentate su %s"
+
+#. translators: 1: site name, 2: username, 3: list of what was switched off, 4: where the request came from
+#: includes/class-alerts.php:62
+msgid ""
+"%2$s changed the two-factor settings on %1$s. Switched off:\n"
+"\n"
+"%3$s\n"
+"\n"
+"%4$s\n"
+"\n"
+"If this wasn't you or someone you know, sign in, check the settings, and change your password."
+msgstr ""
+"%2$s ha modificato le impostazioni a due fattori su %1$s. Disattivato:\n"
+"\n"
+"%3$s\n"
+"\n"
+"%4$s\n"
+"\n"
+"Se non sei stato tu o qualcuno che conosci, accedi, controlla le impostazioni e cambia la tua password."
+
+#: includes/class-alerts.php:64
+msgid "A background process"
+msgstr "Un processo in background"
+
+#. translators: %s: display name of the person who made the change
+#: includes/class-alerts.php:144
+msgid "Changed by %s, not from your own account."
+msgstr "Modificato da %s, non dal tuo account."
+
+#. translators: %s: site name
+#: includes/class-alerts.php:156
+msgid "Your sign-in methods changed on %s"
+msgstr "I tuoi metodi di accesso sono cambiati su %s"
+
+#. translators: 1: site name, 2: list of changes, 3: request origin
+#: includes/class-alerts.php:162
+msgid ""
+"The two-factor methods on your %1$s account were changed.\n"
+"\n"
+"%2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"If this was not you, change your password and contact a site administrator immediately: someone with your password can use a second factor of their own to keep access."
+msgstr ""
+"I metodi a due fattori del tuo account su %1$s sono stati modificati.\n"
+"\n"
+"%2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"Se non sei stato tu, cambia subito la tua password e contatta un amministratore del sito: chi conosce la tua password può usare un proprio secondo fattore per mantenere l'accesso."
+
+#. translators: %s: site name
+#: includes/class-alerts.php:207
+msgid "Set up two-factor authentication on %s"
+msgstr "Configura l'autenticazione a due fattori su %s"
+
+#: includes/class-alerts.php:212
+msgid "You need to do this before your next sign-in."
+msgstr "Devi farlo prima del tuo prossimo accesso."
+
+#. translators: %s: human-readable time difference, e.g. "6 days"
+#: includes/class-alerts.php:216
+msgid "You have %s to do this."
+msgstr "Hai %s per farlo."
+
+#. translators: 1: site name, 2: how long they have, 3: setup URL
+#: includes/class-alerts.php:223
+msgid ""
+"%1$s now requires a second step when you sign in.\n"
+"\n"
+"%2$s After that you will be asked to set it up before you can continue.\n"
+"\n"
+"Set it up here:\n"
+"%3$s"
+msgstr ""
+"%1$s ora richiede un secondo passaggio quando accedi.\n"
+"\n"
+"%2$s Dopodiché ti verrà chiesto di configurarlo prima di poter continuare.\n"
+"\n"
+"Configuralo qui:\n"
+"%3$s"
+
+#: includes/class-alerts.php:245
+msgid "The request origin could not be determined."
+msgstr "Non è stato possibile determinare l'origine della richiesta."
+
+#. translators: %s: IP address
+#: includes/class-alerts.php:250
+msgid "Requested from %s, which may be a proxy rather than the device itself."
+msgstr "Richiesta da %s, che potrebbe essere un proxy e non il dispositivo stesso."
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:274
+msgid "A passkey named \"%s\" was added. It was registered for you, so it only works after your password."
+msgstr "È stata aggiunta una passkey chiamata \"%s\". È stata registrata per te, quindi funziona solo dopo la password."
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:279
+msgid "A passkey named \"%s\" was added."
+msgstr "È stata aggiunta una passkey chiamata \"%s\"."
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:286
+msgid "A passkey named \"%s\" was removed."
+msgstr "È stata rimossa una passkey chiamata \"%s\"."
+
+#: includes/class-alerts.php:292
+msgid "Your authenticator app was replaced with a new one."
+msgstr "La tua app di autenticazione è stata sostituita con una nuova."
+
+#: includes/class-alerts.php:295
+msgid "New backup codes were generated, and the old ones stopped working."
+msgstr "Sono stati generati nuovi codici di ripristino e i precedenti non funzionano più."
+
+#. translators: %s: comma-separated list of method names
+#: includes/class-alerts.php:311
+msgid "Added: %s"
+msgstr "Aggiunto: %s"
+
+#. translators: %s: comma-separated list of method names
+#: includes/class-alerts.php:318
+msgid "Removed: %s"
+msgstr "Rimosso: %s"
+
+#: includes/class-app-passwords.php:68
+msgid "This account uses two-factor authentication. Use an application password for API access."
+msgstr "Questo account usa l'autenticazione a due fattori. Usa una password dell'applicazione per l'accesso all'API."
+
+#: includes/class-challenge.php:144 includes/class-challenge.php:152 includes/class-challenge.php:183 includes/class-challenge.php:217 includes/class-rest.php:462 includes/class-rest.php:508
+msgid "This verification session has expired. Please log in again."
+msgstr "Questa sessione di verifica è scaduta. Accedi di nuovo."
+
+#: includes/class-challenge.php:167 includes/class-passwordless.php:392 includes/class-step-up.php:409
+msgid "Too many failed attempts. Please wait before trying again."
+msgstr "Troppi tentativi falliti. Attendi prima di riprovare."
+
+#: includes/class-challenge.php:189 includes/class-challenge.php:193
+msgid "Verification failed."
+msgstr "Verifica non riuscita."
+
+#: includes/class-challenge.php:222
+msgid "Email codes are not set up for this account."
+msgstr "I codici via email non sono configurati per questo account."
+
+#. translators: %d: seconds
+#: includes/class-challenge.php:231
+msgid "Please wait %d second before asking for another code."
+msgid_plural "Please wait %d seconds before asking for another code."
+msgstr[0] "Attendi %d secondo prima di richiedere un altro codice."
+msgstr[1] "Attendi %d secondi prima di richiedere un altro codice."
+
+#: includes/class-challenge.php:239
+msgid "The code could not be sent. Please try again."
+msgstr "Non è stato possibile inviare il codice. Riprova."
+
+#: includes/class-challenge.php:349
+msgid "Your sign-in session ended. Please sign in again."
+msgstr "La tua sessione di accesso è terminata. Accedi di nuovo."
+
+#: includes/class-challenge.php:383 includes/class-challenge.php:399
+msgid "Verification failed. Please try again."
+msgstr "Verifica non riuscita. Riprova."
+
+#: includes/class-challenge.php:393
+msgid "A new code is on its way."
+msgstr "Un nuovo codice sta arrivando."
+
+#: includes/class-challenge.php:458
+msgid "You have logged in successfully."
+msgstr "Hai effettuato l'accesso correttamente."
+
+#: includes/class-challenge.php:622 includes/class-woocommerce.php:130 templates/challenge.php:37 templates/challenge.php:65
+msgid "Two-factor authentication"
+msgstr "Autenticazione a due fattori"
+
+#. translators: %s: URL of the two-factor page
+#: includes/class-credential-changes.php:75
+msgid "Confirm it is you before changing your password or email: %s"
+msgstr "Conferma la tua identità prima di modificare la password o l'email: %s"
+
+#. translators: %s: human-readable duration, e.g. "5 minutes"
+#: includes/class-enforcement.php:99
+msgid "This server's clock looks about %s out of step with authenticator apps, which will reject codes that are actually correct. Ask your host to check NTP."
+msgstr "L'orologio di questo server sembra sfasato di circa %s rispetto alle app di autenticazione, che rifiuteranno codici in realtà corretti. Chiedi al tuo hosting di controllare l'NTP."
+
+#: includes/class-enforcement.php:117
+msgid "Sigil could not read an authenticator secret it needed. This usually follows a change to the WordPress salts in wp-config.php. Restore the previous salts, or ask the affected people to set up their authenticator again. Defining SIGIL_KEY in wp-config.php keeps secrets readable through future salt changes."
+msgstr "Sigil non è riuscito a leggere un segreto di autenticazione necessario. Di solito succede dopo una modifica ai salt di WordPress in wp-config.php. Ripristina i salt precedenti, oppure chiedi agli utenti interessati di configurare di nuovo la propria app di autenticazione. Definire SIGIL_KEY in wp-config.php mantiene i segreti leggibili anche dopo future modifiche ai salt."
+
+#. translators: %d: number of unused backup codes
+#: includes/class-enforcement.php:143
+msgid "You have %d backup code left."
+msgid_plural "You have %d backup codes left."
+msgstr[0] "Ti rimane %d codice di ripristino."
+msgstr[1] "Ti rimangono %d codici di ripristino."
+
+#: includes/class-enforcement.php:147 includes/class-wizard.php:362 templates/enrol.php:187
+msgid "Generate new backup codes"
+msgstr "Genera nuovi codici di ripristino"
+
+#: includes/class-enforcement.php:179
+msgid "Two-factor authentication is required for your account. You have 1 day left to set it up."
+msgstr "L'autenticazione a due fattori è obbligatoria per il tuo account. Hai ancora 1 giorno per configurarla."
+
+#. translators: %d: days remaining in the grace period
+#: includes/class-enforcement.php:183
+msgid "Two-factor authentication is required for your account. You have %d days left to set it up."
+msgstr "L'autenticazione a due fattori è obbligatoria per il tuo account. Hai ancora %d giorni per configurarla."
+
+#: includes/class-enforcement.php:190
+msgid "Set up 2FA now"
+msgstr "Configura ora la 2FA"
+
+#: includes/class-enforcement.php:191 includes/class-import-migration.php:77 includes/class-wizard.php:158
+msgid "Dismiss"
+msgstr "Ignora"
+
+#: includes/class-enforcement.php:197 includes/providers/class-passkey.php:639
+msgid "You must be logged in."
+msgstr "Devi aver effettuato l'accesso."
+
+#: includes/class-enrolment.php:38 includes/class-enrolment.php:139 templates/enrol.php:45
+msgid "Two-Factor Authentication"
+msgstr "Autenticazione a due fattori"
+
+#: includes/class-enrolment.php:39
+msgid "Two-Factor Auth"
+msgstr "Autenticazione a due fattori"
+
+#: includes/class-enrolment.php:97
+msgid "Authenticator setup QR code"
+msgstr "Codice QR per la configurazione dell'app di autenticazione"
+
+#: includes/class-enrolment.php:98
+msgid "Scanning is unavailable here. Enter the secret key manually in your authenticator app."
+msgstr "La scansione non è disponibile qui. Inserisci manualmente la chiave segreta nella tua app di autenticazione."
+
+#: includes/class-enrolment.php:108 includes/class-settings.php:70 includes/class-wizard.php:207
+msgid "You do not have permission to access this page."
+msgstr "Non hai l'autorizzazione per accedere a questa pagina."
+
+#: includes/class-enrolment.php:142 templates/import.php:95
+msgid "Methods"
+msgstr "Metodi"
+
+#: includes/class-enrolment.php:143
+msgid "None set up yet."
+msgstr "Nessun metodo configurato."
+
+#: includes/class-enrolment.php:147
+msgid "Asked for first"
+msgstr "Richiesto per primo"
+
+#: includes/class-enrolment.php:150 includes/class-policy.php:185
+msgid "Trusted devices"
+msgstr "Dispositivi attendibili"
+
+#. translators: %d: number of trusted devices
+#: includes/class-enrolment.php:154
+msgid "%d trusted device"
+msgid_plural "%d trusted devices"
+msgstr[0] "%d dispositivo attendibile"
+msgstr[1] "%d dispositivi attendibili"
+
+#: includes/class-enrolment.php:162
+msgid "Manage two-factor authentication"
+msgstr "Gestisci l'autenticazione a due fattori"
+
+#: includes/class-enrolment.php:164
+msgid "Reset two-factor authentication"
+msgstr "Reimposta l'autenticazione a due fattori"
+
+#: includes/class-enrolment.php:194
+msgid "That authentication method is not available for this account."
+msgstr "Questo metodo di autenticazione non è disponibile per questo account."
+
+#: includes/class-enrolment.php:209 includes/class-enrolment.php:312 includes/class-enrolment.php:391 includes/class-enrolment.php:430 includes/class-enrolment.php:447 includes/class-enrolment.php:479 includes/class-enrolment.php:497 includes/class-enrolment.php:514 includes/class-enrolment.php:535
+msgid "You are not allowed to change two-factor methods for this user."
+msgstr "Non hai il permesso di modificare i metodi a due fattori per questo utente."
+
+#: includes/class-enrolment.php:221 includes/class-enrolment.php:235 includes/class-enrolment.php:324
+msgid "Unknown authentication method."
+msgstr "Metodo di autenticazione sconosciuto."
+
+#: includes/class-enrolment.php:332
+msgid "That authentication method is not set up."
+msgstr "Quel metodo di autenticazione non è configurato."
+
+#: includes/class-enrolment.php:349
+msgid "You cannot remove your last authentication method while two-factor authentication is required."
+msgstr "Non puoi rimuovere l'ultimo metodo di autenticazione finché l'autenticazione a due fattori è obbligatoria."
+
+#: includes/class-enrolment.php:403
+msgid "That passkey is not registered on this account."
+msgstr "Quella passkey non è registrata su questo account."
+
+#: includes/class-enrolment.php:545
+msgid "Backup codes are not available."
+msgstr "I codici di ripristino non sono disponibili."
+
+#: includes/class-enrolment.php:565
+msgid "You can only confirm your own account."
+msgstr "Puoi confermare solo il tuo account."
+
+#: includes/class-enrolment.php:601
+msgid "You can only forget the devices trusted on your own account."
+msgstr "Puoi dimenticare solo i dispositivi attendibili del tuo account."
+
+#: includes/class-enrolment.php:758
+msgid "Password"
+msgstr "Password"
+
+#: includes/class-enrolment.php:763
+msgid "Or a code from your authenticator app"
+msgstr "Oppure un codice dalla tua app di autenticazione"
+
+#: includes/class-enrolment.php:770
+msgid "Confirm"
+msgstr "Conferma"
+
+#: includes/class-frontend.php:106 includes/class-woocommerce.php:136
+msgid "Sign in to manage two-factor authentication."
+msgstr "Accedi per gestire l'autenticazione a due fattori."
+
+#. translators: %s: name of the other two-factor plugin
+#: includes/class-import-migration.php:72
+msgid "The %s plugin is active alongside Sigil. Import its users' two-factor methods into Sigil, then deactivate it so there is one place sign-ins are checked."
+msgstr "Il plugin %s è attivo insieme a Sigil. Importa in Sigil i metodi di autenticazione a due fattori dei suoi utenti, poi disattivalo, così i controlli di accesso avvengono in un solo punto."
+
+#. translators: %s: name of the other two-factor plugin
+#: includes/class-import-migration.php:75 templates/import.php:41
+msgid "Import from %s"
+msgstr "Importa da %s"
+
+#: includes/class-import-migration.php:103
+msgid "You do not have permission to import two-factor data."
+msgstr "Non hai l'autorizzazione per importare i dati di autenticazione a due fattori."
+
+#: includes/class-import-migration.php:110 includes/class-import-migration.php:148
+msgid "Unknown import source."
+msgstr "Origine dell'importazione sconosciuta."
+
+#: includes/class-import-migration.php:129 includes/class-import-migration.php:142 includes/class-wizard.php:413 includes/class-wizard.php:449
+msgid "You do not have permission to change these settings."
+msgstr "Non hai l'autorizzazione per modificare queste impostazioni."
+
+#: includes/class-import.php:330 includes/providers/class-passkey.php:54 includes/providers/class-passkey.php:209
+msgid "Passkey"
+msgstr "Passkey"
+
+#: includes/class-import.php:419
+msgid "Passkeys need PHP 8 with the OpenSSL and mbstring extensions, so they were not imported"
+msgstr "Le passkey richiedono PHP 8 con le estensioni OpenSSL e mbstring, quindi non sono state importate"
+
+#: includes/class-import.php:421
+msgid "A passkey is stored in a key format Sigil cannot check, so it was not imported"
+msgstr "Una passkey è salvata in un formato di chiave che Sigil non può verificare, quindi non è stata importata"
+
+#: includes/class-import.php:423
+msgid "A passkey has a credential ID longer than Sigil can store, so it was not imported"
+msgstr "Una passkey ha un ID credenziale più lungo di quanto Sigil possa memorizzare, quindi non è stata importata"
+
+#: includes/class-import.php:425
+msgid "A security key was registered through the old U2F API, which Sigil cannot verify, so it was not imported"
+msgstr "Una chiave di sicurezza è stata registrata tramite la vecchia API U2F, che Sigil non può verificare, quindi non è stata importata"
+
+#: includes/class-import.php:427
+msgid "A passkey is already registered to a different account in Sigil, so it was not imported"
+msgstr "Una passkey è già registrata su un altro account in Sigil, quindi non è stata importata"
+
+#. translators: %s: relying party domain the passkeys were registered for
+#: includes/class-import.php:430
+msgid "Passkeys were registered for %s, a different domain from the one Sigil signs in on, so browsers would refuse them. They were not imported"
+msgstr "Le passkey sono state registrate per %s, un dominio diverso da quello su cui Sigil effettua l'accesso, quindi i browser le rifiuterebbero. Non sono state importate"
+
+#. translators: %s: method name in the source plugin
+#: includes/class-import.php:433
+msgid "Method %s has no Sigil equivalent"
+msgstr "Il metodo %s non ha un equivalente in Sigil"
+
+#: includes/class-import.php:435
+msgid "Account has no valid email address, so email codes could not be set up"
+msgstr "L'account non ha un indirizzo email valido, quindi non è stato possibile configurare i codici via email"
+
+#: includes/class-import.php:437
+msgid "Authenticator secret could not be read, so it was not imported"
+msgstr "Non è stato possibile leggere il segreto dell'app di autenticazione, quindi non è stato importato"
+
+#: includes/class-import.php:439
+msgid "Backup codes are in a format Sigil cannot check, so they were not imported"
+msgstr "I codici di ripristino sono in un formato che Sigil non può verificare, quindi non sono stati importati"
+
+#: includes/class-import.php:441
+msgid "Backup codes were switched on but none were left"
+msgstr "I codici di ripristino erano stati attivati, ma non ne era rimasto nessuno"
+
+#. translators: %s: Sigil method id
+#: includes/class-import.php:444
+msgid "Saving %s failed"
+msgstr "Salvataggio di %s non riuscito"
+
+#: includes/class-import.php:446
+msgid "User not found"
+msgstr "Utente non trovato"
+
+#: includes/class-login-guard.php:217
+msgid "This account uses two-factor authentication. Sign in from the login page."
+msgstr "Questo account usa l'autenticazione a due fattori. Accedi dalla pagina di accesso."
+
+#. translators: %d: minutes
+#: includes/class-password-limit.php:399
+msgid "Too many failed sign-in attempts. Try again in about %d minute."
+msgid_plural "Too many failed sign-in attempts. Try again in about %d minutes."
+msgstr[0] "Troppi tentativi di accesso falliti. Riprova tra circa %d minuto."
+msgstr[1] "Troppi tentativi di accesso falliti. Riprova tra circa %d minuti."
+
+#: includes/class-passwordless.php:325
+msgid "That passkey could not be verified. Please try again."
+msgstr "Non è stato possibile verificare la passkey. Riprova."
+
+#: includes/class-passwordless.php:401
+msgid "or"
+msgstr "oppure"
+
+#: includes/class-passwordless.php:402
+msgid "Sign in with a passkey"
+msgstr "Accedi con una passkey"
+
+#: includes/class-passwordless.php:419 includes/providers/class-passkey.php:705
+msgid "Follow the browser prompt to use your passkey…"
+msgstr "Segui le istruzioni del browser per usare la tua passkey…"
+
+#: includes/class-passwordless.php:420 includes/providers/class-passkey.php:706
+msgid "Verifying…"
+msgstr "Verifica in corso…"
+
+#: includes/class-passwordless.php:421 includes/providers/class-passkey.php:707
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Riprova."
+
+#: includes/class-policy.php:145
+msgid "Requiring two-factor authentication"
+msgstr "Richiesta dell'autenticazione a due fattori"
+
+#: includes/class-policy.php:146
+msgid "Requiring it for all users"
+msgstr "Richiesta per tutti gli utenti"
+
+#: includes/class-policy.php:147 templates/settings.php:176
+msgid "Passwordless sign-in"
+msgstr "Accesso senza password"
+
+#: includes/class-policy.php:148
+msgid "Password attempt limits"
+msgstr "Limiti ai tentativi di inserimento della password"
+
+#. translators: %s: role slug
+#: includes/class-policy.php:161
+msgid "Requiring it for the %s role"
+msgstr "Richiesta per il ruolo %s"
+
+#. translators: %s: role slug
+#: includes/class-policy.php:168
+msgid "Blocking application passwords for the %s role"
+msgstr "Blocco delle password delle applicazioni per il ruolo %s"
+
+#: includes/class-policy.php:176
+msgid "The minimum capability rule"
+msgstr "La regola della capacità minima"
+
+#: includes/class-policy.php:181
+msgid "Accepting email codes without setup"
+msgstr "Accettazione dei codici via email senza configurazione"
+
+#: includes/class-policy.php:189
+msgid "How long a device stays trusted"
+msgstr "Per quanto tempo un dispositivo resta attendibile"
+
+#: includes/class-policy.php:194
+msgid "Which roles can trust a device"
+msgstr "Quali ruoli possono rendere attendibile un dispositivo"
+
+#: includes/class-policy.php:266
+msgid "Nothing was saved. This would require two-factor authentication for your own account, and you have not set up a method yet, so you would be locked out. Set up a passkey or an authenticator app first, then try again."
+msgstr "Non è stato salvato nulla. Questa modifica richiederebbe l'autenticazione a due fattori per il tuo account, ma non hai ancora configurato alcun metodo, quindi resteresti bloccato fuori. Configura prima una passkey o un'app di autenticazione, poi riprova."
+
+#: includes/class-providers.php:161
+msgid "You can only prefer a method you have set up."
+msgstr "Puoi preferire solo un metodo che hai già configurato."
+
+#: includes/class-recovery.php:49 includes/class-recovery.php:190
+msgid "You are not allowed to reset two-factor authentication for this user."
+msgstr "Non hai il permesso di reimpostare l'autenticazione a due fattori per questo utente."
+
+#: includes/class-recovery.php:74 includes/class-recovery.php:184
+msgid "Invalid user."
+msgstr "Utente non valido."
+
+#: includes/class-recovery.php:82 includes/class-rest.php:294 includes/providers/class-passkey.php:560
+msgid "User not found."
+msgstr "Utente non trovato."
+
+#: includes/class-recovery.php:159
+msgid "Reset 2FA"
+msgstr "Reimposta 2FA"
+
+#: includes/class-recovery.php:177
+msgid "Reset two-factor authentication for this user? Their enrolled methods will be removed and their sessions will end."
+msgstr "Reimpostare l'autenticazione a due fattori per questo utente? I metodi registrati verranno rimossi e le sue sessioni termineranno."
+
+#: includes/class-recovery.php:221
+msgid "Two-factor authentication was reset for that user."
+msgstr "L'autenticazione a due fattori è stata reimpostata per quell'utente."
+
+#: includes/class-recovery.php:225
+msgid "Could not reset two-factor authentication for that user."
+msgstr "Non è stato possibile reimpostare l'autenticazione a due fattori per quell'utente."
+
+#: includes/class-recovery.php:238
+msgid "a site administrator"
+msgstr "un amministratore del sito"
+
+#: includes/class-recovery.php:245
+msgid "a site administrator (via command line)"
+msgstr "un amministratore del sito (tramite riga di comando)"
+
+#. translators: %s: site name
+#: includes/class-recovery.php:250
+msgid "Your two-factor authentication was reset on %s"
+msgstr "La tua autenticazione a due fattori è stata reimpostata il %s"
+
+#. translators: 1: site name, 2: actor description
+#: includes/class-recovery.php:256
+msgid ""
+"Your two-factor authentication methods on %1$s were reset by %2$s.\n"
+"\n"
+"You can sign in with your password alone until you set up two-factor authentication again.\n"
+"\n"
+"If you did not expect this change, contact a site administrator immediately."
+msgstr ""
+"I tuoi metodi di autenticazione a due fattori su %1$s sono stati reimpostati da %2$s.\n"
+"\n"
+"Puoi accedere con la sola password finché non configuri di nuovo l'autenticazione a due fattori.\n"
+"\n"
+"Se non ti aspettavi questa modifica, contatta subito un amministratore del sito."
+
+#: includes/class-rest.php:424
+msgid "No role on this site has that capability, so the rule would cover nobody."
+msgstr "Nessun ruolo di questo sito dispone di quella capacità, quindi la regola non si applicherebbe a nessuno."
+
+#: includes/class-rest.php:583
+msgid "Too many sign-in attempts from this address. Please wait a few minutes and try again."
+msgstr "Troppi tentativi di accesso da questo indirizzo. Attendi qualche minuto e riprova."
+
+#: includes/class-rest.php:590
+msgid "Signing in with a passkey alone is not available on this site."
+msgstr "L'accesso con la sola passkey non è disponibile su questo sito."
+
+#: includes/class-review-prompt.php:137
+msgid "You just signed in with a passkey."
+msgstr "Hai appena effettuato l'accesso con una passkey."
+
+#: includes/class-review-prompt.php:140
+msgid "You just signed in with your authenticator app."
+msgstr "Hai appena effettuato l'accesso con la tua app di autenticazione."
+
+#: includes/class-review-prompt.php:142
+msgid "You just signed in with an emailed code."
+msgstr "Hai appena effettuato l'accesso con un codice ricevuto via email."
+
+#: includes/class-review-prompt.php:154
+msgid "Sigil is protecting your login"
+msgstr "Sigil sta proteggendo il tuo accesso"
+
+#: includes/class-review-prompt.php:158
+msgid "If Sigil has made your logins safer, a short review on WordPress.org helps other site owners find it."
+msgstr "Se Sigil ha reso più sicuri i tuoi accessi, una breve recensione su WordPress.org aiuta altri proprietari di siti a trovarlo."
+
+#: includes/class-review-prompt.php:162
+msgid "Leave a review"
+msgstr "Lascia una recensione"
+
+#: includes/class-review-prompt.php:163
+msgid "Maybe later"
+msgstr "Forse più tardi"
+
+#: includes/class-review-prompt.php:164
+msgid "Don't ask again"
+msgstr "Non chiedermelo più"
+
+#: includes/class-review-prompt.php:173 includes/class-users-column.php:132
+msgid "You do not have permission to do that."
+msgstr "Non hai l'autorizzazione per farlo."
+
+#: includes/class-review-prompt.php:180
+msgid "Unknown choice."
+msgstr "Scelta sconosciuta."
+
+#: includes/class-settings.php:50 includes/class-settings.php:51 includes/class-settings.php:60 includes/class-settings.php:61 templates/settings.php:34
+msgid "Sigil"
+msgstr "Sigil"
+
+#: includes/class-settings.php:101
+msgid "You do not have permission to save these settings."
+msgstr "Non hai l'autorizzazione per salvare queste impostazioni."
+
+#: includes/class-step-up.php:428
+msgid "Confirm it is you before changing security settings."
+msgstr "Conferma la tua identità prima di modificare le impostazioni di sicurezza."
+
+#: includes/class-step-up.php:428
+msgid "Confirm it is you before changing your sign-in methods."
+msgstr "Conferma la tua identità prima di modificare i tuoi metodi di accesso."
+
+#: includes/class-step-up.php:442
+msgid "A passkey can sign you in on its own, so adding one needs your password or one of your current methods, even if you have only just signed in."
+msgstr "Una passkey può farti accedere da sola, quindi per aggiungerne una servono la tua password o uno dei tuoi metodi attuali, anche se hai appena effettuato l'accesso."
+
+#: includes/class-step-up.php:514
+msgid "That did not confirm it is you. Please try again."
+msgstr "La tua identità non è stata confermata. Riprova."
+
+#. translators: %d: number of days a device stays trusted
+#: includes/class-trusted-devices.php:239
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Considera attendibile questo dispositivo per %d giorno"
+msgstr[1] "Considera attendibile questo dispositivo per %d giorni"
+
+#: includes/class-two-factor-import.php:521
+msgid "Authenticator app was switched on but never set up in Two Factor"
+msgstr "L'app di autenticazione era stata attivata ma non è mai stata configurata in Two Factor"
+
+#: includes/class-two-factor-import.php:523
+msgid "WebAuthn was switched on but no security key or passkey was ever registered"
+msgstr "WebAuthn era stato attivato ma non è mai stata registrata alcuna chiave di sicurezza o passkey"
+
+#: includes/class-two-factor-import.php:525
+msgid "Two Factor data exists but no method was switched on, so nothing was imported"
+msgstr "Esistono dati di Two Factor ma nessun metodo era stato attivato, quindi non è stato importato nulla"
+
+#: includes/class-users-column.php:35
+msgid "2FA"
+msgstr "2FA"
+
+#. translators: %s: time left, e.g. "12 minutes"
+#: includes/class-users-column.php:58
+msgid "Locked, %s left"
+msgstr "Bloccato, %s rimanenti"
+
+#: includes/class-users-column.php:79 includes/class-users-column.php:84
+msgid "Not set up"
+msgstr "Non configurato"
+
+#. translators: %s: local deadline date/time
+#: includes/class-users-column.php:95
+msgid "Not set up (due %s)"
+msgstr "Non configurato (scadenza %s)"
+
+#: includes/class-users-column.php:121
+msgid "Unlock sign-in"
+msgstr "Sblocca l'accesso"
+
+#. translators: %s: username
+#: includes/class-users-column.php:151
+msgid "Sign-in reopened for %s."
+msgstr "Accesso riaperto per %s."
+
+#: includes/class-users-column.php:165
+msgid "2FA set up"
+msgstr "2FA configurata"
+
+#: includes/class-users-column.php:166
+msgid "2FA not set up"
+msgstr "2FA non configurata"
+
+#: includes/class-users-column.php:167
+msgid "2FA overdue"
+msgstr "2FA in ritardo"
+
+#: includes/class-wizard.php:121 includes/class-wizard.php:215 templates/settings.php:72
+msgid "Set up two-factor authentication"
+msgstr "Configura l'autenticazione a due fattori"
+
+#: includes/class-wizard.php:122
+msgid "Set up two-factor"
+msgstr "Configura Two-Factor"
+
+#: includes/class-wizard.php:156
+msgid "Two-factor authentication is installed but not yet set up."
+msgstr "L'autenticazione a due fattori è installata ma non ancora configurata."
+
+#: includes/class-wizard.php:157
+msgid "Walk me through it"
+msgstr "Guidami passo passo"
+
+#: includes/class-wizard.php:220 includes/class-wizard.php:284
+msgid "Add a passkey"
+msgstr "Aggiungi una passkey"
+
+#: includes/class-wizard.php:221 includes/class-wizard.php:326
+msgid "Save your backup codes"
+msgstr "Salva i tuoi codici di ripristino"
+
+#: includes/class-wizard.php:222
+msgid "Require it for roles"
+msgstr "Richiedila per i ruoli"
+
+#: includes/class-wizard.php:260
+msgid "That did not work. Please try again."
+msgstr "Non ha funzionato. Riprova."
+
+#: includes/class-wizard.php:277
+msgid "Neither a passkey nor an authenticator app can be used on this account."
+msgstr "Su questo account non è possibile usare né una passkey né un'app di autenticazione."
+
+#: includes/class-wizard.php:278
+msgid "See the other options"
+msgstr "Vedi le altre opzioni"
+
+#: includes/class-wizard.php:284
+msgid "Add an authenticator app"
+msgstr "Aggiungi un'app di autenticazione"
+
+#: includes/class-wizard.php:285
+msgid "Set up a second factor for yourself before requiring it of anyone else. Turning on enforcement first is how an administrator becomes the first person locked out."
+msgstr "Configura un secondo fattore per te prima di richiederlo agli altri. Attivare prima l'obbligo è il modo in cui un amministratore diventa il primo a restare bloccato fuori."
+
+#: includes/class-wizard.php:290 includes/class-wizard.php:301
+msgid "Use an authenticator app instead"
+msgstr "Usa invece un'app di autenticazione"
+
+#: includes/class-wizard.php:306
+msgid "Passkeys need PHP 8.0 or newer, so an authenticator app is the way in on this server."
+msgstr "Le passkey richiedono PHP 8.0 o versioni successive, quindi su questo server l'app di autenticazione è l'unica strada per accedere."
+
+#: includes/class-wizard.php:312
+msgid "Enable authenticator app"
+msgstr "Abilita l'app di autenticazione"
+
+#: includes/class-wizard.php:316
+msgid "Use a passkey instead"
+msgstr "Usa invece una passkey"
+
+#: includes/class-wizard.php:340
+msgid "Confirm it is you before generating backup codes."
+msgstr "Conferma la tua identità prima di generare i codici di ripristino."
+
+#: includes/class-wizard.php:343 includes/class-wizard.php:366
+msgid "I have saved them, continue"
+msgstr "Li ho salvati, continua"
+
+#: includes/class-wizard.php:351 templates/enrol.php:202
+msgid "Generate backup codes"
+msgstr "Genera i codici di ripristino"
+
+#: includes/class-wizard.php:372
+msgid "Require it for roles (optional)"
+msgstr "Richiedila per i ruoli (facoltativo)"
+
+#: includes/class-wizard.php:373
+msgid "Pick the roles that must set up two-factor authentication. A grace period gives existing users time to set themselves up instead of meeting a wall at their next sign-in. You can change this later under Settings, Sigil."
+msgstr "Scegli i ruoli che devono configurare l'autenticazione a due fattori. Un periodo di tolleranza dà agli utenti esistenti il tempo di configurarsi da soli, senza trovarsi davanti a un muro al prossimo accesso. Puoi modificare questa impostazione in seguito da Impostazioni, Sigil."
+
+#: includes/class-wizard.php:381 templates/settings.php:127
+msgid "All users"
+msgstr "Tutti gli utenti"
+
+#: includes/class-wizard.php:382
+msgid "Includes roles added later, such as by WooCommerce or an SEO plugin. Application passwords are controlled separately, per role, under Settings."
+msgstr "Include i ruoli aggiunti in seguito, ad esempio da WooCommerce o da un plugin SEO. Le password delle applicazioni si controllano separatamente, per ruolo, in Impostazioni."
+
+#: includes/class-wizard.php:391 templates/settings.php:165
+msgid "Grace period (days)"
+msgstr "Periodo di tolleranza (giorni)"
+
+#: includes/class-wizard.php:394
+msgid "Require two-factor for these roles"
+msgstr "Richiedi Two-Factor per questi ruoli"
+
+#: includes/class-wizard.php:395
+msgid "Skip, I will do this later"
+msgstr "Salta, lo farò più tardi"
+
+#: includes/class-woocommerce.php:111
+msgid "Two-factor"
+msgstr "Two-Factor"
+
+#: includes/class-wordfence-import.php:417
+msgid "<strong>Error:</strong> The username or password you entered is incorrect."
+msgstr "<strong>Errore:</strong> il nome utente o la password inseriti non sono corretti."
+
+#: includes/class-wordfence-import.php:423
+msgid "Wordfence two-factor is switched off for the site, so the authenticator it holds was not protecting the account and was not imported"
+msgstr "Two-Factor di Wordfence è disabilitato per il sito, quindi l'app di autenticazione che contiene non proteggeva l'account e non è stata importata"
+
+#: includes/class-wordfence-import.php:425
+msgid "Wordfence passkeys are switched off for the site, so they were not imported"
+msgstr "Le passkey di Wordfence sono disabilitate per il sito, quindi non sono state importate"
+
+#: includes/class-wp-2fa-import.php:527
+msgid "Authenticator app was chosen but no secret was ever saved in WP 2FA"
+msgstr "È stata scelta l'app di autenticazione, ma in WP 2FA non è mai stata salvata alcuna chiave segreta"
+
+#: includes/class-wp-2fa-import.php:529
+msgid "WP 2FA's encryption key is missing, so the authenticator secret could not be read"
+msgstr "La chiave di cifratura di WP 2FA non è presente, quindi non è stato possibile leggere la chiave segreta dell'app di autenticazione"
+
+#: includes/class-wp-2fa-import.php:531
+msgid "WP 2FA sent codes to a different address from the account email, so email codes were not set up"
+msgstr "WP 2FA inviava i codici a un indirizzo diverso dall'email dell'account, quindi i codici via email non sono stati configurati"
+
+#: includes/class-wp-2fa-import.php:533
+msgid "Passkeys were chosen but none was ever registered"
+msgstr "Sono state scelte le passkey, ma non ne è mai stata registrata nessuna"
+
+#: includes/class-wp-2fa-import.php:535
+msgid "WP 2FA data exists but no method was switched on, so nothing was imported"
+msgstr "Esistono dati di WP 2FA, ma nessun metodo era attivo, quindi non è stato importato nulla"
+
+#: includes/providers/class-backup-codes.php:28
+msgid "Backup codes"
+msgstr "Codici di ripristino"
+
+#: includes/providers/class-backup-codes.php:133
+msgid "Backup codes are already set. Generate new codes to replace them; the old ones will stop working."
+msgstr "I codici di ripristino sono già impostati. Genera nuovi codici per sostituirli: quelli vecchi smetteranno di funzionare."
+
+#. translators: %d: number of unused backup codes remaining
+#: includes/providers/class-backup-codes.php:137
+msgid "%d backup code remaining."
+msgid_plural "%d backup codes remaining."
+msgstr[0] "%d codice di ripristino rimanente."
+msgstr[1] "%d codici di ripristino rimanenti."
+
+#: includes/providers/class-backup-codes.php:142
+msgid "You are running low on backup codes. Generate new ones now and keep them somewhere safe."
+msgstr "I tuoi codici di ripristino stanno per esaurirsi. Generane subito di nuovi e conservali in un posto sicuro."
+
+#: includes/providers/class-backup-codes.php:145
+msgid "Backup codes have not been generated yet."
+msgstr "I codici di ripristino non sono ancora stati generati."
+
+#: includes/providers/class-backup-codes.php:155
+msgid "Save these backup codes now. They will not be shown again."
+msgstr "Salva subito questi codici di ripristino. Non verranno mostrati di nuovo."
+
+#: includes/providers/class-backup-codes.php:156
+msgid "Each code can be used once if you lose access to your other authentication methods."
+msgstr "Ogni codice può essere usato una sola volta se perdi l'accesso agli altri metodi di autenticazione."
+
+#: includes/providers/class-backup-codes.php:166
+msgid "Download as text"
+msgstr "Scarica come testo"
+
+#: includes/providers/class-backup-codes.php:181
+msgid "Backup code"
+msgstr "Codice di ripristino"
+
+#: includes/providers/class-backup-codes.php:183
+msgid "Enter one of your backup codes."
+msgstr "Inserisci uno dei tuoi codici di ripristino."
+
+#: includes/providers/class-email.php:26 includes/providers/class-email.php:89
+msgid "Email code"
+msgstr "Codice via email"
+
+#: includes/providers/class-email.php:45
+msgid "We will send a six-digit code to your account email when you sign in."
+msgstr "Quando accedi, invieremo un codice di sei cifre all'email del tuo account."
+
+#. translators: %s: user email address
+#: includes/providers/class-email.php:50
+msgid "Codes go to: %s"
+msgstr "I codici vengono inviati a: %s"
+
+#: includes/providers/class-email.php:66
+msgid "Your account needs a valid email address to use email codes."
+msgstr "Per usare i codici via email, il tuo account deve avere un indirizzo email valido."
+
+#: includes/providers/class-email.php:91
+msgid "Enter the six-digit code we sent to your email."
+msgstr "Inserisci il codice di sei cifre che ti abbiamo inviato via email."
+
+#. translators: %s: site name
+#: includes/providers/class-email.php:171
+msgid "Your login code for %s"
+msgstr "Il tuo codice di accesso per %s"
+
+#. translators: 1: site name, 2: six-digit code, 3: where the request came from
+#: includes/providers/class-email.php:186
+msgid ""
+"Someone is trying to sign in to %1$s.\n"
+"\n"
+"Your one-time code is: %2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"This code expires in ten minutes and can only be used once.\n"
+"\n"
+"Nobody from %1$s will ever ask you for this code. If you did not try to sign in, you can ignore this email, and consider changing your password: whoever asked for this code already has it."
+msgstr ""
+"Qualcuno sta cercando di accedere a %1$s.\n"
+"\n"
+"Il tuo codice monouso è: %2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"Questo codice scade tra dieci minuti e può essere usato una sola volta.\n"
+"\n"
+"Nessuno di %1$s ti chiederà mai questo codice. Se non hai provato ad accedere, puoi ignorare questa email e valuta di cambiare la password: chi ha richiesto questo codice ce l'ha già."
+
+#: includes/providers/class-passkey.php:82 includes/providers/class-passkey.php:137 includes/providers/class-passkey.php:240 includes/providers/class-passkey.php:551
+msgid "Passkeys are not available in this environment."
+msgstr "Le passkey non sono disponibili in questo ambiente."
+
+#: includes/providers/class-passkey.php:90
+msgid "Register a passkey for this account. You will be prompted by your browser or device."
+msgstr "Registra una passkey per questo account. Il browser o il dispositivo ti guiderà nel procedimento."
+
+#: includes/providers/class-passkey.php:91
+msgid "Device label"
+msgstr "Nome del dispositivo"
+
+#: includes/providers/class-passkey.php:93
+msgid "Register passkey"
+msgstr "Registra passkey"
+
+#: includes/providers/class-passkey.php:120
+msgid "These passkeys may only work after your password. Register one again on the same device to sign in with the passkey alone."
+msgstr "Queste passkey potrebbero funzionare solo dopo la password. Registrane una di nuovo sullo stesso dispositivo per accedere solo con la passkey."
+
+#: includes/providers/class-passkey.php:124
+msgid "Register again"
+msgstr "Registra di nuovo"
+
+#: includes/providers/class-passkey.php:141 includes/providers/class-passkey.php:547 includes/providers/class-passkey.php:607
+msgid "You are not allowed to enrol a passkey for this user."
+msgstr "Non hai l'autorizzazione per registrare una passkey per questo utente."
+
+#: includes/providers/class-passkey.php:163 includes/providers/class-passkey.php:201
+msgid "Invalid passkey registration data."
+msgstr "Dati di registrazione della passkey non validi."
+
+#: includes/providers/class-passkey.php:168
+msgid "Registration challenge expired. Please try again."
+msgstr "La richiesta di registrazione è scaduta. Riprova."
+
+#: includes/providers/class-passkey.php:193
+msgid "Passkey registration failed verification."
+msgstr "La verifica della registrazione della passkey non è riuscita."
+
+#: includes/providers/class-passkey.php:205
+msgid "This passkey is already registered."
+msgstr "Questa passkey è già registrata."
+
+#: includes/providers/class-passkey.php:220
+msgid "Could not store the passkey."
+msgstr "Impossibile salvare la passkey."
+
+#: includes/providers/class-passkey.php:249
+msgid "No passkeys are registered for this account."
+msgstr "Per questo account non è registrata alcuna passkey."
+
+#: includes/providers/class-passkey.php:256
+msgid "Use your passkey to continue."
+msgstr "Usa la tua passkey per continuare."
+
+#: includes/providers/class-passkey.php:257
+msgid "Use passkey"
+msgstr "Usa la passkey"
+
+#: includes/providers/class-passkey.php:594
+msgid "Could not start passkey registration."
+msgstr "Impossibile avviare la registrazione della passkey."
+
+#: includes/providers/class-passkey.php:634 includes/providers/class-passkey.php:704
+msgid "Passkey registered."
+msgstr "Passkey registrata."
+
+#: includes/providers/class-passkey.php:702
+msgid "Passkeys are not supported in this browser or context. Use HTTPS and a modern browser."
+msgstr "Le passkey non sono supportate in questo browser o contesto. Usa HTTPS e un browser moderno."
+
+#: includes/providers/class-passkey.php:703
+msgid "Follow the browser prompt to register your passkey…"
+msgstr "Segui le istruzioni del browser per registrare la tua passkey..."
+
+#: includes/providers/class-totp.php:35
+msgid "Authenticator app"
+msgstr "App di autenticazione"
+
+#: includes/providers/class-totp.php:68
+msgid "Secret key"
+msgstr "Chiave segreta"
+
+#: includes/providers/class-totp.php:70
+msgid "Provisioning URI"
+msgstr "URI di provisioning"
+
+#: includes/providers/class-totp.php:74
+msgid "Verification code"
+msgstr "Codice di verifica"
+
+#: includes/providers/class-totp.php:93
+msgid "Invalid authenticator secret."
+msgstr "Segreto di autenticazione non valido."
+
+#: includes/providers/class-totp.php:100 includes/providers/class-totp.php:137
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Inserisci il codice di 6 cifre generato dalla tua app di autenticazione."
+
+#: includes/providers/class-totp.php:107
+msgid "That code did not match. Check the time on your device and try again."
+msgstr "Il codice non corrisponde. Controlla l'ora sul tuo dispositivo e riprova."
+
+#: includes/providers/class-totp.php:115
+msgid "Could not store the authenticator secret."
+msgstr "Impossibile salvare il segreto di autenticazione."
+
+#: includes/providers/class-totp.php:135
+msgid "Authenticator code"
+msgstr "Codice di autenticazione"
+
+#. translators: %s: username
+#: templates/challenge.php:39 templates/challenge.php:81
+msgid "Signing in as %s."
+msgstr "Accesso come %s in corso."
+
+#: templates/challenge.php:40 templates/challenge.php:114
+msgid "Verify"
+msgstr "Verifica"
+
+#: templates/challenge.php:41 templates/challenge.php:130 templates/challenge.php:134
+msgid "Verify another way:"
+msgstr "Verifica in un altro modo:"
+
+#: templates/challenge.php:42 templates/challenge.php:144
+msgid "Cancel and go back to login"
+msgstr "Annulla e torna all'accesso"
+
+#: templates/challenge.php:125
+msgid "Send a new code"
+msgstr "Invia un nuovo codice"
+
+#: templates/enrol.php:47
+msgid "Add a second step to your sign-in. Passkeys are the simplest option when your device supports them; an authenticator app works everywhere."
+msgstr "Aggiungi un secondo passaggio al tuo accesso. Le passkey sono l'opzione più semplice quando il tuo dispositivo le supporta; un'app di autenticazione funziona ovunque."
+
+#: templates/enrol.php:56
+msgid "Method saved. Save your backup codes below, they will not be shown again."
+msgstr "Metodo salvato. Salva qui sotto i tuoi codici di ripristino: non verranno mostrati di nuovo."
+
+#: templates/enrol.php:59
+msgid "Authentication method saved."
+msgstr "Metodo di autenticazione salvato."
+
+#: templates/enrol.php:62
+msgid "Authentication method removed."
+msgstr "Metodo di autenticazione rimosso."
+
+#: templates/enrol.php:65
+msgid "Passkey removed. Delete it from your password manager too, or your browser will keep offering it."
+msgstr "Passkey rimossa. Eliminala anche dal tuo gestore di password, altrimenti il browser continuerà a proportela."
+
+#: templates/enrol.php:68
+msgid "You will be asked for this method first from now on."
+msgstr "D'ora in poi ti verrà richiesto prima questo metodo."
+
+#: templates/enrol.php:71
+msgid "Confirmed. You can change your sign-in methods for the next few minutes."
+msgstr "Confermato. Per qualche minuto puoi modificare i tuoi metodi di accesso."
+
+#: templates/enrol.php:74
+msgid "Every trusted device has been forgotten. Each one will be asked for a second factor at its next sign-in."
+msgstr "Tutti i dispositivi attendibili sono stati dimenticati. A ciascuno verrà richiesto un secondo fattore al prossimo accesso."
+
+#: templates/enrol.php:77
+msgid "Saved."
+msgstr "Salvato."
+
+#: templates/enrol.php:87
+msgid "Could not update two-factor authentication."
+msgstr "Impossibile aggiornare l'autenticazione a due fattori."
+
+#: templates/enrol.php:110
+msgid "Active methods:"
+msgstr "Metodi attivi:"
+
+#: templates/enrol.php:116
+msgid "No authentication methods are set up yet."
+msgstr "Non è ancora stato configurato alcun metodo di autenticazione."
+
+#: templates/enrol.php:120
+msgid "Authentication methods"
+msgstr "Metodi di autenticazione"
+
+#: templates/enrol.php:140
+msgid "On"
+msgstr "Attivo"
+
+#: templates/enrol.php:160
+msgid "Confirm it is you"
+msgstr "Conferma che sei tu"
+
+#: templates/enrol.php:162
+msgid "Before adding, replacing or removing a sign-in method, confirm it is you with your password or one of your current methods. Signing in again works too."
+msgstr "Prima di aggiungere, sostituire o rimuovere un metodo di accesso, conferma che sei tu con la tua password o con uno dei tuoi metodi attuali. Funziona anche accedere di nuovo."
+
+#: templates/enrol.php:191
+msgid "Generating new codes invalidates any codes you still have written down."
+msgstr "Generando nuovi codici, quelli che hai ancora annotato non saranno più validi."
+
+#: templates/enrol.php:210
+msgid "This method is set up on your account."
+msgstr "Questo metodo è configurato sul tuo account."
+
+#: templates/enrol.php:218
+msgid "This is the method you are asked for first."
+msgstr "È il metodo che ti viene richiesto per primo."
+
+#: templates/enrol.php:225
+msgid "Ask for this one first"
+msgstr "Richiedi questo per primo"
+
+#: templates/enrol.php:236
+msgid "Remove all passkeys"
+msgstr "Rimuovi tutte le passkey"
+
+#: templates/enrol.php:236
+msgid "Remove this method"
+msgstr "Rimuovi questo metodo"
+
+#: templates/enrol.php:241
+msgid "You can register another passkey below."
+msgstr "Puoi registrare un'altra passkey qui sotto."
+
+#. translators: %s: method label
+#: templates/enrol.php:264
+msgid "Enable %s"
+msgstr "Abilita %s"
+
+#. translators: %d: number of trusted devices
+#: templates/enrol.php:289
+msgid "%d device skips the second step when you sign in."
+msgid_plural "%d devices skip the second step when you sign in."
+msgstr[0] "%d dispositivo salta il secondo passaggio quando accedi."
+msgstr[1] "%d dispositivi saltano il secondo passaggio quando accedi."
+
+#: templates/enrol.php:295
+msgid "Forget trusted devices"
+msgstr "Dimentica i dispositivi attendibili"
+
+#: templates/import.php:33
+msgid "Copies each user's email codes, authenticator app, backup codes and WebAuthn passkeys from the Two Factor plugin into Sigil."
+msgstr "Copia in Sigil i codici via email, l'app di autenticazione, i codici di ripristino e le passkey WebAuthn di ogni utente dal plugin Two Factor."
+
+#: templates/import.php:34
+msgid "Copies each user's authenticator app, email codes, passkeys and backup codes from WP 2FA into Sigil."
+msgstr "Copia in Sigil l'app di autenticazione, i codici via email, le passkey e i codici di ripristino di ogni utente da WP 2FA."
+
+#: templates/import.php:35
+msgid "Copies each user's authenticator app, recovery codes and passkeys from Wordfence Login Security into Sigil."
+msgstr "Copia in Sigil l'app di autenticazione, i codici di ripristino e le passkey di ogni utente da Wordfence Login Security."
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:48
+msgid "%s's own data is left untouched. Users with a method that cannot be carried over are listed below, and it keeps protecting them while it is active. Running it again skips anything already in Sigil."
+msgstr "I dati di %s non vengono toccati. Gli utenti con un metodo che non può essere trasferito sono elencati qui sotto, e il plugin continua a proteggerli finché è attivo. Se lo esegui di nuovo, tutto ciò che è già in Sigil viene saltato."
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:54
+msgid "Once the import looks right, deactivate %s. Until then Sigil asks the users it covers and it asks everyone else, so nobody is asked twice."
+msgstr "Quando l'importazione ti sembra corretta, disattiva %s. Fino ad allora Sigil lo chiede agli utenti che copre e lo chiede a tutti gli altri, così a nessuno viene chiesto due volte."
+
+#: templates/import.php:61
+msgid "Preview: nothing was changed."
+msgstr "Anteprima: non è stato modificato nulla."
+
+#: templates/import.php:61
+msgid "Import finished."
+msgstr "Importazione completata."
+
+#. translators: %d: number of users
+#: templates/import.php:67
+msgid "Users with data to look at: %d"
+msgstr "Utenti con dati da esaminare: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:69
+msgid "Not using it (skipped): %d"
+msgstr "Non lo usano (saltati): %d"
+
+#. translators: %d: number of users
+#: templates/import.php:71
+msgid "Email codes set up: %d"
+msgstr "Codici via email configurati: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:73
+msgid "Authenticator apps imported: %d"
+msgstr "App di autenticazione importate: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:75
+msgid "Users with passkeys imported: %d"
+msgstr "Utenti con passkey importate: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:77
+msgid "Backup code sets imported: %d"
+msgstr "Set di codici di ripristino importati: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:79
+msgid "Users with a method already in Sigil: %d"
+msgstr "Utenti con un metodo già presente in Sigil: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:81
+msgid "Need attention, still protected by the other plugin: %d"
+msgstr "Richiedono attenzione, ancora protetti dall'altro plugin: %d"
+
+#: templates/import.php:94
+msgid "User"
+msgstr "Utente"
+
+#: templates/import.php:96
+msgid "Needs attention"
+msgstr "Richiede attenzione"
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:109
+msgid "Ask this user to set up a method in Sigil before %s is deactivated"
+msgstr "Chiedi a questo utente di configurare un metodo in Sigil prima che %s venga disattivato"
+
+#: templates/import.php:128
+msgid "Preview import"
+msgstr "Anteprima importazione"
+
+#: templates/import.php:129
+msgid "Import now"
+msgstr "Importa ora"
+
+#: templates/import.php:133
+msgid "WP 2FA policy"
+msgstr "Policy di WP 2FA"
+
+#. translators: 1: comma-separated role names, 2: number of days
+#: templates/import.php:140
+msgid "WP 2FA requires two-factor for these roles: %1$s, with %2$d days to set it up. Applying it switches Sigil's requirement on for the same roles. Nothing changes until you choose to."
+msgstr "WP 2FA richiede l'autenticazione a due fattori per questi ruoli: %1$s, con %2$d giorni di tempo per configurarla. Applicandola, il requisito di Sigil viene attivato per gli stessi ruoli. Non cambia nulla finché non lo decidi tu."
+
+#: templates/import.php:150
+msgid "Apply WP 2FA policy to Sigil"
+msgstr "Applica la policy di WP 2FA a Sigil"
+
+#: templates/import.php:153
+msgid "WP 2FA does not require two-factor for any role, so there is no policy to bring across."
+msgstr "WP 2FA non richiede l'autenticazione a due fattori per nessun ruolo, quindi non c'è nessuna policy da trasferire."
+
+#: templates/import.php:156
+msgid "WP 2FA also enforces or exempts individual users, or only super administrators. Sigil's policy works by role, so those settings are not brought across; set them up again in Sigil if you still need them."
+msgstr "WP 2FA applica o esenta anche singoli utenti, oppure solo i super amministratori. La policy di Sigil funziona per ruolo, quindi queste impostazioni non vengono trasferite: configurale di nuovo in Sigil se ti servono ancora."
+
+#: templates/passkey-list.php:21
+msgid "Registered passkeys"
+msgstr "Passkey registrate"
+
+#: templates/passkey-list.php:27
+msgid "never used"
+msgstr "mai usata"
+
+#. translators: %s: date
+#: templates/passkey-list.php:30
+msgid "last used %s"
+msgstr "ultimo utilizzo %s"
+
+#. translators: 1: date added, 2: "last used <date>" or "never used"
+#: templates/passkey-list.php:41
+msgid "Added %1$s, %2$s"
+msgstr "Aggiunta %1$s, %2$s"
+
+#. translators: %s: passkey label
+#: templates/passkey-list.php:56
+msgid "Remove %s"
+msgstr "Rimuovi %s"
+
+#: templates/passkey-list.php:59
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: templates/settings.php:37
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: templates/settings.php:41
+msgid "Confirmed. Save the settings again to apply your changes."
+msgstr "Confermato. Salva di nuovo le impostazioni per applicare le modifiche."
+
+#: templates/settings.php:50
+msgid "Nothing was saved. Loosening these settings needs a quick confirmation that it is you."
+msgstr "Non è stato salvato nulla. Per allentare queste impostazioni serve una rapida conferma che sei davvero tu."
+
+#. translators: %s: the capability that was typed
+#: templates/settings.php:61
+msgid "Nothing was saved. \"%s\" is not a capability any role on this site has, so it would cover nobody."
+msgstr "Non è stato salvato nulla. \"%s\" non è una capacità posseduta da nessun ruolo di questo sito, quindi non riguarderebbe nessuno."
+
+#: templates/settings.php:80
+msgid "This policy applies to every site on the network. Accounts are network-wide, so a passkey or authenticator enrolled on one site works on all of them, and only Network Admins can reset another account."
+msgstr "Questa policy si applica a tutti i siti della rete. Gli account sono validi per l'intera rete, quindi una passkey o un'app di autenticazione registrata su un sito funziona su tutti, e solo gli amministratori di rete possono reimpostare un altro account."
+
+#: templates/settings.php:91
+msgid "What 2FA protects"
+msgstr "Cosa protegge l'autenticazione a due fattori"
+
+#: templates/settings.php:95
+msgid "Sigil protects interactive logins (the normal WordPress login form and the challenge that follows). It does not apply to application passwords. REST API and XML-RPC requests authenticated with an application password bypass two-factor authentication entirely. If a role should not use that hole, disable application passwords for that role below."
+msgstr "Sigil protegge gli accessi interattivi (il normale modulo di accesso di WordPress e la verifica che segue). Non si applica alle password delle applicazioni. Le richieste REST API e XML-RPC autenticate con una password delle applicazioni aggirano completamente l'autenticazione a due fattori. Se un ruolo non deve sfruttare questa falla, disabilita qui sotto le password delle applicazioni per quel ruolo."
+
+#: templates/settings.php:109
+msgid "Enforcement"
+msgstr "Applicazione"
+
+#: templates/settings.php:113
+msgid "Require two-factor authentication for selected roles"
+msgstr "Richiedi l'autenticazione a due fattori per i ruoli selezionati"
+
+#: templates/settings.php:119
+msgid "Roles that must enrol"
+msgstr "Ruoli che devono registrarsi"
+
+#: templates/settings.php:122 templates/settings.php:205
+msgid "No roles found."
+msgstr "Nessun ruolo trovato."
+
+#: templates/settings.php:129
+msgid "Includes roles added later, such as by WooCommerce or an SEO plugin. Application passwords are controlled separately, per role, under Disable application passwords."
+msgstr "Include i ruoli aggiunti in seguito, ad esempio da WooCommerce o da un plugin SEO. Le password delle applicazioni sono controllate separatamente, per ruolo, in Disabilita le password delle applicazioni."
+
+#: templates/settings.php:148
+msgid "Minimum capability"
+msgstr "Capacità minima"
+
+#: templates/settings.php:158
+msgid "Optional. Any user with this capability is covered regardless of role. Roles and capability are combined with OR."
+msgstr "Facoltativo. Qualsiasi utente con questa capacità è incluso a prescindere dal ruolo. Ruoli e capacità sono combinati con OR."
+
+#: templates/settings.php:170
+msgid "Days after first coverage before enrolment is forced. Zero means enrol on next login."
+msgstr "Giorni dopo la prima inclusione prima che la registrazione diventi obbligatoria. Zero significa registrarsi al prossimo accesso."
+
+#: templates/settings.php:180
+msgid "Let anyone with a passkey sign in with it alone, without a password"
+msgstr "Consenti a chiunque abbia una passkey di accedere solo con quella, senza password"
+
+#: templates/settings.php:183
+msgid "The passkey must verify the person with a PIN or biometric, so it counts as two-factor authentication on its own. Needs PHP 8.0 or later."
+msgstr "La passkey deve verificare la persona con un PIN o un dato biometrico, quindi vale da sola come autenticazione a due fattori. Richiede PHP 8.0 o versione successiva."
+
+#: templates/settings.php:189
+msgid "Limit password attempts"
+msgstr "Limita i tentativi di inserimento della password"
+
+#: templates/settings.php:193
+msgid "Pause password sign-in for an account or address after repeated wrong passwords"
+msgstr "Sospendi l'accesso con password per un account o un indirizzo dopo ripetute password errate"
+
+#: templates/settings.php:196
+msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Cinque password errate per un account lo sospendono per 15 minuti, più a lungo se il problema si ripete, fino a un massimo di un'ora. L'accesso con una passkey continua a funzionare. Disattiva questa opzione se un altro plugin o il tuo hosting limita già i tentativi di accesso."
+
+#: templates/settings.php:202
+msgid "Disable application passwords"
+msgstr "Disabilita le password delle applicazioni"
+
+#: templates/settings.php:221
+msgid "Blocks creating and using application passwords for the selected roles. Use this when interactive 2FA alone is not enough for that role."
+msgstr "Blocca la creazione e l'uso delle password delle applicazioni per i ruoli selezionati. Usa questa opzione quando la sola 2FA interattiva non basta per quel ruolo."
+
+#: templates/settings.php:228
+msgid "Remember this device"
+msgstr "Ricorda questo dispositivo"
+
+#: templates/settings.php:232
+msgid "Let people skip the second step on a device they trust"
+msgstr "Consenti di saltare il secondo passaggio su un dispositivo attendibile"
+
+#: templates/settings.php:235
+msgid "Trusted for"
+msgstr "Attendibile per"
+
+#: templates/settings.php:237
+msgid "days"
+msgstr "giorni"
+
+#: templates/settings.php:241
+msgid "Roles that may trust a device"
+msgstr "Ruoli che possono rendere attendibile un dispositivo"
+
+#: templates/settings.php:242
+msgid "Roles that may trust a device. Leave all unticked to allow every role."
+msgstr "Ruoli che possono rendere attendibile un dispositivo. Lascia tutto deselezionato per consentirlo a ogni ruolo."
+
+#: templates/settings.php:257
+msgid "Trust ends when someone changes their password or their methods."
+msgstr "L'attendibilità termina quando un utente cambia la password o i propri metodi."
+
+#. translators: %d: number of accounts that currently have trusted devices
+#: templates/settings.php:266
+msgid "Forget the trusted devices of every user (%d account has some)"
+msgid_plural "Forget the trusted devices of every user (%d accounts have some)"
+msgstr[0] "Dimentica i dispositivi attendibili di tutti gli utenti (%d account ne ha)"
+msgstr[1] "Dimentica i dispositivi attendibili di tutti gli utenti (%d account ne hanno)"
+
+#: templates/settings.php:277
+msgid "Accounts with nothing set up"
+msgstr "Account senza alcun metodo configurato"
+
+#: templates/settings.php:281
+msgid "Use email codes for accounts with nothing set up"
+msgstr "Usa i codici via email per gli account senza alcun metodo configurato"
+
+#: templates/settings.php:284
+msgid "Counts an account's own email address as a second factor, so a required policy never meets a wall. It is the weakest method and sorts last: anyone with a passkey or an authenticator is still challenged with that."
+msgstr "Considera l'indirizzo email dell'account come secondo fattore, così un criterio obbligatorio non blocca mai nessuno. È il metodo più debole e viene proposto per ultimo: chi ha una passkey o un'app di autenticazione continua a ricevere la verifica con quella."
+
+#: templates/settings.php:291
+msgid "Authenticator secrets are encrypted with a key derived from your WordPress salts. Define SIGIL_KEY in wp-config.php to keep them readable when the salts are rotated."
+msgstr "I segreti dell'app di autenticazione sono cifrati con una chiave derivata dai salt di WordPress. Definisci SIGIL_KEY in wp-config.php per mantenerli leggibili quando i salt vengono cambiati."
+
+#: templates/settings.php:294
+msgid "Save settings"
+msgstr "Salva le impostazioni"
