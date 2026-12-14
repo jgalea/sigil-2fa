@@ -20,7 +20,13 @@ final class Plugin {
 	private function __construct() {
 	}
 
+	public function load_textdomain(): void {
+		load_plugin_textdomain( 'sigil-2fa', false, dirname( plugin_basename( SIGIL_FILE ) ) . '/languages' );
+	}
+
 	public function boot(): void {
+		add_action( 'init', array( $this, 'load_textdomain' ), 0 );
+
 		require_once SIGIL_DIR . 'includes/class-crypto.php';
 		require_once SIGIL_DIR . 'includes/class-request.php';
 		require_once SIGIL_DIR . 'includes/class-network.php';
