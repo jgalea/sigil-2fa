@@ -96,6 +96,14 @@ Neither contacts an external service.
 4. To require 2FA for other users, open Settings → Sigil and choose the roles and grace period. On a network, that screen is under Network Admin → Settings → Sigil.
 5. If your users do not have dashboard access, create a page containing `[sigil_2fa]` and they can enrol there.
 
+== Screenshots ==
+
+1. The setup wizard walks the first administrator through choosing a method.
+2. The login screen with the "Sign in with a passkey" button.
+3. The two-factor challenge after the password.
+4. The Users screen with a 2FA column showing who has set it up.
+5. Settings → Sigil with role enforcement and the grace period.
+
 == Frequently Asked Questions ==
 
 = What happens if I lose my phone and get locked out? =
