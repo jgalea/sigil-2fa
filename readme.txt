@@ -2,7 +2,7 @@
 Contributors: jeangalea
 Tags: two-factor, 2fa, passkeys, authentication, security
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.5.7
 License: GPL-3.0-or-later
@@ -68,6 +68,18 @@ Several ways back in if a second factor is lost:
 = Application passwords =
 
 Two-factor authentication doesn't apply to application passwords, which authenticate REST API and XML-RPC requests. The settings screen explains this, and application passwords can be disabled per role. The account password itself is refused on XML-RPC and REST for anyone with a second factor, because those requests never reach the second step.
+
+= Sigil Pro =
+
+Sigil Pro is a separate add-on that works alongside this plugin and adds:
+
+* Settings export and import. Export your policy as a file and import it on another site, so every site you run gets the same rules. The file holds settings only: no users, credentials or secrets.
+* Allowed methods per role, for example passkeys only for administrators and no email codes.
+* A second factor to finish a password reset, so a reset link alone can't take over an account.
+* A one-time excuse for a single sign-in when someone has lost their device.
+* A two-factor history on each profile, showing when an account was reset or a sign-in was excused, and by whom.
+* Your own wording and sender address for the login code email, plus your own text and CSS on the challenge screen.
+* A choice of where people land after they finish setting up.
 
 == Third-party libraries ==
 
