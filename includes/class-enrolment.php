@@ -21,6 +21,7 @@ final class Enrolment {
 
 	private function __construct() {
 		add_action( 'admin_menu', array( $this, 'register_menu' ) );
+		add_action( 'admin_init', array( $this, 'redirect_old_setup_url' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_assets' ) );
 		add_action( 'admin_post_sigil_enrol', array( $this, 'handle_enrol_post' ) );
 		add_action( 'admin_post_sigil_remove_method', array( $this, 'handle_remove_post' ) );
@@ -31,6 +32,31 @@ final class Enrolment {
 		add_action( 'admin_post_sigil_forget_devices', array( $this, 'handle_forget_devices_post' ) );
 		add_action( 'show_user_profile', array( $this, 'render_profile_section' ) );
 		add_action( 'edit_user_profile', array( $this, 'render_profile_section' ) );
+	}
+
+	public static function page_url( int $user_id = 0 ): string {
+		$user_id = $user_id > 0 ? $user_id : get_current_user_id();
+		$parent  = user_can( $user_id, 'list_users' ) ? 'users.php' : 'profile.php';
+
+		return add_query_arg( 'page', self::PAGE_SLUG, admin_url( $parent ) );
+	}
+
+	public function redirect_old_setup_url(): void {
+		global $pagenow;
+
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- a plain redirect to the same screen, nothing is changed.
+		if ( 'users.php' !== $pagenow || current_user_can( 'list_users' ) || ! isset( $_GET['page'] ) || self::PAGE_SLUG !== sanitize_key( wp_unslash( (string) $_GET['page'] ) ) ) {
+			return;
+		}
+
+		$url = self::page_url();
+		if ( isset( $_GET['method'] ) ) {
+			$url = add_query_arg( 'method', sanitize_key( wp_unslash( (string) $_GET['method'] ) ), $url );
+		}
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
+
+		wp_safe_redirect( $url );
+		exit;
 	}
 
 	public function register_menu(): void {
@@ -159,7 +185,7 @@ final class Enrolment {
 
 		echo '<tr><th scope="row"></th><td>';
 		if ( (int) get_current_user_id() === $user_id ) {
-			echo '<a class="button" href="' . esc_url( admin_url( 'users.php?page=' . self::PAGE_SLUG ) ) . '">' . esc_html__( 'Manage two-factor authentication', 'sigil-2fa' ) . '</a>';
+			echo '<a class="button" href="' . esc_url( self::page_url() ) . '">' . esc_html__( 'Manage two-factor authentication', 'sigil-2fa' ) . '</a>';
 		} elseif ( current_user_can( 'edit_users' ) && array() !== $labels ) {
 			echo '<a class="button sigil-reset-2fa" href="' . esc_url( Recovery::reset_url( $user_id ) ) . '" onclick="return confirm( \'' . esc_js( Recovery::reset_confirmation() ) . '\' );">' . esc_html__( 'Reset two-factor authentication', 'sigil-2fa' ) . '</a>';
 		}
@@ -835,13 +861,7 @@ final class Enrolment {
 		if ( '' !== $front ) {
 			$url = add_query_arg( $args, $front );
 		} elseif ( $current === $user_id ) {
-			$url = add_query_arg(
-				array_merge(
-					array( 'page' => self::PAGE_SLUG ),
-					$args
-				),
-				admin_url( 'users.php' )
-			);
+			$url = add_query_arg( $args, self::page_url() );
 		} else {
 			$url = add_query_arg(
 				$args,

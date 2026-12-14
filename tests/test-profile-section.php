@@ -41,7 +41,7 @@ class Test_Profile_Section extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'Authenticator app', $html );
 		$this->assertStringContainsString( 'Email', $html );
 		$this->assertStringContainsString( '1 trusted device', $html );
-		$this->assertStringContainsString( esc_url( admin_url( 'users.php?page=' . Enrolment::PAGE_SLUG ) ), $html );
+		$this->assertStringContainsString( esc_url( admin_url( 'profile.php?page=' . Enrolment::PAGE_SLUG ) ), $html );
 	}
 
 	public function test_an_administrator_gets_a_reset_link_not_a_form(): void {

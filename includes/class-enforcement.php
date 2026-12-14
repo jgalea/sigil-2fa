@@ -51,7 +51,7 @@ final class Enforcement {
 	 * for the admin screen when members have no dashboard access.
 	 */
 	public static function setup_url(): string {
-		$url = admin_url( 'users.php?page=' . self::SETUP_PAGE );
+		$url = Enrolment::page_url();
 
 		/**
 		 * Filter the enrolment URL users are pushed to.

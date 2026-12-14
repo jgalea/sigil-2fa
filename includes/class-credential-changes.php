@@ -73,7 +73,7 @@ final class Credential_Changes {
 			sprintf(
 				/* translators: %s: URL of the two-factor page */
 				__( 'Confirm it is you before changing your password or email: %s', 'sigil-2fa' ),
-				admin_url( 'users.php?page=' . Enrolment::PAGE_SLUG )
+				Enrolment::page_url()
 			),
 			array( 'status' => 403 )
 		);
