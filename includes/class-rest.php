@@ -412,6 +412,9 @@ final class REST {
 		if ( isset( $body['limit_passwords'] ) ) {
 			$patch['limit_passwords'] = (bool) $body['limit_passwords'];
 		}
+		if ( isset( $body['password_limits'] ) && is_array( $body['password_limits'] ) ) {
+			$patch['password_limits'] = array_map( 'intval', array_intersect_key( $body['password_limits'], Password_Limit::DEFAULTS ) );
+		}
 		if ( isset( $body['enforce_all'] ) ) {
 			$patch['enforce_all'] = (bool) $body['enforce_all'];
 		}

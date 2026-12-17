@@ -172,6 +172,18 @@ class Test_REST extends WP_UnitTestCase {
 		$this->assertTrue( \Sigil\Policy::get()['roles']['administrator'] );
 	}
 
+	public function test_password_limits_can_be_tightened_over_rest(): void {
+		$admin = $this->user_manager();
+		\Sigil\Store::set_method( $admin, 'totp', array( 'secret' => 'x' ) );
+		wp_set_current_user( $admin );
+
+		$response = $this->request( 'POST', '/sigil/v1/policy', array( 'password_limits' => array( 'attempts' => 3, 'bogus' => 9 ) ) );
+
+		$this->assertSame( 200, $response->get_status() );
+		$this->assertSame( 3, $response->get_data()['password_limits']['attempts'] );
+		$this->assertArrayNotHasKey( 'bogus', $response->get_data()['password_limits'] );
+	}
+
 	public function test_a_capability_no_role_has_is_refused(): void {
 		wp_set_current_user( $this->user_manager() );
 

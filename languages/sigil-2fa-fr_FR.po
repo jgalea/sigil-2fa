@@ -24,16 +24,6 @@ msgstr "Sigil – Passkeys et authentification à deux facteurs"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "Authentification à deux facteurs pour les connexions WordPress : clés d’accès, applications d’authentification, codes de récupération et codes par e-mail, avec application par rôle, prise en charge du multisite et récupération de compte."
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1409,10 +1399,6 @@ msgstr "Limiter les tentatives de mot de passe"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "Suspendre la connexion par mot de passe pour un compte ou une adresse après plusieurs mots de passe erronés"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "Cinq mots de passe erronés pour un compte le suspendent pendant 15 minutes, voire plus longtemps si cela se répète, jusqu’à une heure. La connexion avec une clé d’accès reste possible. Désactivez cette option si une autre extension ou votre hébergeur limite déjà les tentatives de connexion."
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "Désactiver les mots de passe d’application"
@@ -1475,3 +1461,59 @@ msgstr "Les secrets de l’application d’authentification sont chiffrés avec 
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "Enregistrer les réglages"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "Nombre de mots de passe erronés autorisés"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "Durée d’une suspension de connexion"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "Suspendre un compte après"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "mots de passe erronés"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "La première suspension dure"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "minutes"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "Suspension la plus longue"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "Suspendre une adresse IP après"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "mots de passe erronés, tous comptes confondus"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Chaque suspension le même jour dure deux fois plus longtemps que la précédente, jusqu’à la suspension la plus longue. Dans les bureaux, les écoles et sur les réseaux mobiles, de nombreuses personnes partagent une seule adresse IP : gardez la limite par adresse bien au-dessus de la limite par compte. La connexion avec une clé d’accès reste possible pendant une suspension. Désactivez cette option si une autre extension ou votre hébergeur limite déjà les tentatives de connexion."
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "Du code sur ce site modifie ces valeurs via le filtre %s, qui a la priorité sur ce qui est enregistré ici."

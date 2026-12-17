@@ -24,16 +24,6 @@ msgstr "Sigil – Passkeys en twee-factor authenticatie"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "Twee-factor authenticatie voor WordPress-logins: passkeys, authenticator apps, back-up codes en e-mailcodes, met afdwinging per rol, multisite-ondersteuning en accountherstel."
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1409,10 +1399,6 @@ msgstr "Wachtwoordpogingen beperken"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "Inloggen met wachtwoord voor een account of adres pauzeren na herhaaldelijk foute wachtwoorden"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "Na vijf foute wachtwoorden voor een account wordt dat account 15 minuten gepauzeerd, langer als het blijft gebeuren, tot maximaal een uur. Inloggen met een passkey blijft werken. Schakel dit uit als een andere plugin of je host het aantal inlogpogingen al beperkt."
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "Applicatie wachtwoorden uitschakelen"
@@ -1475,3 +1461,59 @@ msgstr "Authenticator geheimen worden versleuteld met een sleutel die is afgelei
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "Instellingen opslaan"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "Hoeveel foute wachtwoorden zijn toegestaan"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "Hoe lang een inlogpauze duurt"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "Een account pauzeren na"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "foute wachtwoorden"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "Eerste pauze duurt"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "minuten"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "Langste pauze"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "Een IP-adres pauzeren na"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "foute wachtwoorden, over alle accounts samen"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Elke volgende pauze op dezelfde dag duurt twee keer zo lang als de vorige, tot de langste pauze. Op kantoren, scholen en mobiele netwerken delen veel mensen één IP-adres, dus houd de adreslimiet ruim boven de accountlimiet. Inloggen met een passkey blijft werken tijdens een pauze. Schakel dit uit als een andere plugin of je host het aantal inlogpogingen al beperkt."
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "Code op deze site wijzigt deze waarden via het filter %s, dat voorrang heeft op wat hier is opgeslagen."

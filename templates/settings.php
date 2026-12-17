@@ -192,9 +192,41 @@ $step_up_error = isset( $step_up_error ) ? (string) $step_up_error : '';
 						<input type="checkbox" name="sigil_policy[limit_passwords]" value="1" <?php checked( ! empty( $policy['limit_passwords'] ) ); ?> />
 						<?php echo esc_html__( 'Pause password sign-in for an account or address after repeated wrong passwords', 'sigil-2fa' ); ?>
 					</label>
+					<?php $sigil_limits = \Sigil\Password_Limit::sanitize_limits( $policy['password_limits'] ?? array() ); ?>
+					<fieldset style="margin-top:8px;">
+						<legend class="screen-reader-text"><?php echo esc_html__( 'Password attempt limits', 'sigil-2fa' ); ?></legend>
+						<p>
+							<label for="sigil-limit-attempts"><?php echo esc_html__( 'Pause an account after', 'sigil-2fa' ); ?></label>
+							<input type="number" min="1" max="100" step="1" id="sigil-limit-attempts" name="sigil_policy[password_limits][attempts]" value="<?php echo esc_attr( (string) $sigil_limits['attempts'] ); ?>" class="small-text" />
+							<?php echo esc_html__( 'wrong passwords', 'sigil-2fa' ); ?>
+						</p>
+						<p>
+							<label for="sigil-limit-window"><?php echo esc_html__( 'First pause lasts', 'sigil-2fa' ); ?></label>
+							<input type="number" min="1" max="1440" step="1" id="sigil-limit-window" name="sigil_policy[password_limits][window_minutes]" value="<?php echo esc_attr( (string) max( 1, (int) round( $sigil_limits['window'] / MINUTE_IN_SECONDS ) ) ); ?>" class="small-text" />
+							<?php echo esc_html__( 'minutes', 'sigil-2fa' ); ?>
+						</p>
+						<p>
+							<label for="sigil-limit-max"><?php echo esc_html__( 'Longest pause', 'sigil-2fa' ); ?></label>
+							<input type="number" min="1" max="10080" step="1" id="sigil-limit-max" name="sigil_policy[password_limits][max_lockout_minutes]" value="<?php echo esc_attr( (string) max( 1, (int) round( $sigil_limits['max_lockout'] / MINUTE_IN_SECONDS ) ) ); ?>" class="small-text" />
+							<?php echo esc_html__( 'minutes', 'sigil-2fa' ); ?>
+						</p>
+						<p>
+							<label for="sigil-limit-ip"><?php echo esc_html__( 'Pause an IP address after', 'sigil-2fa' ); ?></label>
+							<input type="number" min="1" max="10000" step="1" id="sigil-limit-ip" name="sigil_policy[password_limits][ip_attempts]" value="<?php echo esc_attr( (string) $sigil_limits['ip_attempts'] ); ?>" class="small-text" />
+							<?php echo esc_html__( 'wrong passwords, across all accounts', 'sigil-2fa' ); ?>
+						</p>
+					</fieldset>
 					<p class="description">
-						<?php echo esc_html__( 'Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts.', 'sigil-2fa' ); ?>
+						<?php echo esc_html__( 'Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts.', 'sigil-2fa' ); ?>
 					</p>
+					<?php if ( has_filter( 'sigil_password_limits' ) ) : ?>
+						<p class="description">
+							<?php
+							/* translators: %s: filter name */
+							echo esc_html( sprintf( __( 'Code on this site changes these numbers through the %s filter, which takes priority over what is saved here.', 'sigil-2fa' ), 'sigil_password_limits' ) );
+							?>
+						</p>
+					<?php endif; ?>
 				</td>
 			</tr>
 

@@ -22,7 +22,8 @@ final class Policy {
 	 *   grace_days: int,
 	 *   block_app_passwords: array<string, bool>,
 	 *   passwordless: bool,
-	 *   limit_passwords: bool
+	 *   limit_passwords: bool,
+	 *   password_limits: array{attempts: int, ip_attempts: int, window: int, max_lockout: int}
 	 * }
 	 */
 	private static function defaults(): array {
@@ -35,6 +36,7 @@ final class Policy {
 			'block_app_passwords' => [],
 			'passwordless'        => true,
 			'limit_passwords'     => true,
+			'password_limits'     => Password_Limit::DEFAULTS,
 		];
 	}
 
@@ -47,7 +49,8 @@ final class Policy {
 	 *   grace_days: int,
 	 *   block_app_passwords: array<string, bool>,
 	 *   passwordless: bool,
-	 *   limit_passwords: bool
+	 *   limit_passwords: bool,
+	 *   password_limits: array{attempts: int, ip_attempts: int, window: int, max_lockout: int}
 	 * }
 	 */
 	public static function get(): array {
@@ -80,6 +83,11 @@ final class Policy {
 	 * @return array<string, mixed>
 	 */
 	private static function merged( array $current, array $patch ): array {
+		// A patch may carry only some of the limits; the rest stay as they are.
+		if ( isset( $patch['password_limits'] ) && is_array( $patch['password_limits'] ) ) {
+			$patch['password_limits'] = array_merge( (array) ( $current['password_limits'] ?? array() ), $patch['password_limits'] );
+		}
+
 		$after = self::sanitize( array_merge( $current, $patch ) );
 		$extra = array_merge( array_intersect_key( $current, array_flip( self::EXTRA ) ), array_intersect_key( $patch, array_flip( self::EXTRA ) ) );
 
@@ -152,6 +160,19 @@ final class Policy {
 		foreach ( $labels as $key => $label ) {
 			if ( ! empty( $before[ $key ] ) && empty( $after[ $key ] ) ) {
 				$out[] = $label;
+			}
+		}
+
+		// The numbers only protect anything while limiting is on, and switching
+		// it off is already listed above.
+		if ( ! empty( $before['limit_passwords'] ) && ! empty( $after['limit_passwords'] ) ) {
+			$was = Password_Limit::sanitize_limits( $before['password_limits'] ?? array() );
+			$now = Password_Limit::sanitize_limits( $after['password_limits'] ?? array() );
+			if ( $now['attempts'] > $was['attempts'] || $now['ip_attempts'] > $was['ip_attempts'] ) {
+				$out[] = __( 'How many wrong passwords are allowed', 'sigil-2fa' );
+			}
+			if ( $now['window'] < $was['window'] || $now['max_lockout'] < $was['max_lockout'] ) {
+				$out[] = __( 'How long a sign-in pause lasts', 'sigil-2fa' );
 			}
 		}
 
@@ -362,7 +383,8 @@ final class Policy {
 	 *   grace_days: int,
 	 *   block_app_passwords: array<string, bool>,
 	 *   passwordless: bool,
-	 *   limit_passwords: bool
+	 *   limit_passwords: bool,
+	 *   password_limits: array{attempts: int, ip_attempts: int, window: int, max_lockout: int}
 	 * }
 	 */
 	private static function sanitize( array $policy ): array {
@@ -387,6 +409,7 @@ final class Policy {
 			'block_app_passwords' => self::sanitize_role_map( $policy['block_app_passwords'] ?? [] ),
 			'passwordless'        => ! empty( $policy['passwordless'] ),
 			'limit_passwords'     => ! empty( $policy['limit_passwords'] ),
+			'password_limits'     => Password_Limit::sanitize_limits( $policy['password_limits'] ?? array() ),
 		];
 	}
 

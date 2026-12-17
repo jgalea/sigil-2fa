@@ -24,16 +24,6 @@ msgstr "Sigil – Passkeys und Zwei-Faktor-Authentifizierung"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "Zwei-Faktor-Authentifizierung für WordPress-Anmeldungen: Passkeys, Authentifizierungs-Apps, Wiederherstellungscodes und E-Mail-Codes, mit Durchsetzung pro Rolle, Multisite-Unterstützung und Kontowiederherstellung."
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1409,10 +1399,6 @@ msgstr "Passwortversuche begrenzen"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "Die Passwort-Anmeldung für ein Konto oder eine Adresse nach wiederholt falschen Passwörtern pausieren"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "Fünf falsche Passwörter für ein Konto pausieren es für 15 Minuten, bei weiteren Versuchen länger, bis zu einer Stunde. Die Anmeldung mit einem Passkey funktioniert weiterhin. Deaktiviere diese Option, wenn ein anderes Plugin oder dein Hoster die Anmeldeversuche bereits begrenzt."
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "Anwendungspasswörter deaktivieren"
@@ -1475,3 +1461,59 @@ msgstr "Die Geheimnisse der Authentifizierungs-App werden mit einem Schlüssel v
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "Einstellungen speichern"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "Wie viele falsche Passwörter erlaubt sind"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "Wie lange eine Anmeldepause dauert"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "Konto pausieren nach"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "falschen Passwörtern"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "Erste Pause dauert"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "Minuten"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "Längste Pause"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "IP-Adresse pausieren nach"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "falschen Passwörtern, über alle Konten hinweg"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Jede weitere Pause am selben Tag dauert doppelt so lange wie die vorherige, bis zur längsten Pause. In Büros, Schulen und Mobilfunknetzen teilen sich viele Menschen eine IP-Adresse, daher sollte das Adresslimit deutlich über dem Kontolimit liegen. Die Anmeldung mit einem Passkey funktioniert auch während einer Pause. Deaktiviere diese Option, wenn ein anderes Plugin oder dein Hoster die Anmeldeversuche bereits begrenzt."
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "Code auf dieser Website ändert diese Werte über den Filter %s, der Vorrang vor den hier gespeicherten Werten hat."

@@ -24,16 +24,6 @@ msgstr "Sigil – パスキーと2要素認証"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "WordPress のログイン用2要素認証プラグイン。パスキー、認証アプリ、リカバリコード、メールコードに対応し、ロール別の必須設定、マルチサイト、アカウントの復旧にも対応しています。"
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1402,10 +1392,6 @@ msgstr "パスワード試行を制限"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "パスワードを繰り返し間違えたアカウントまたはアドレスに対して、パスワードによるログインを一時停止する"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "1つのアカウントでパスワードを5回間違えると15分間停止され、繰り返すほど停止時間が延び、最長で1時間になります。パスキーでのログインは引き続き利用できます。他のプラグインやホスティング側ですでにログイン試行を制限している場合は、この設定をオフにしてください。"
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "アプリケーションパスワードを無効化"
@@ -1467,3 +1453,59 @@ msgstr "認証アプリのシークレットは、WordPress の salt から生�
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "設定を保存"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "許可するパスワードの誤入力回数"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "ログイン停止の長さ"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "アカウントを一時停止する誤入力回数"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "回"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "最初の停止時間"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "分"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "最長の停止時間"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "IPアドレスを一時停止する誤入力回数"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "回（全アカウントの合計）"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "同じ日に停止が繰り返されるたびに停止時間は前回の2倍になり、最長の停止時間で頭打ちになります。オフィス、学校、モバイル回線では多くの人が1つのIPアドレスを共有するため、アドレスの上限はアカウントの上限より十分大きく設定してください。停止中もパスキーでのログインは利用できます。他のプラグインやホスティング側ですでにログイン試行を制限している場合は、この設定をオフにしてください。"
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "このサイトのコードが %s フィルターでこれらの値を変更しており、ここで保存した値より優先されます。"

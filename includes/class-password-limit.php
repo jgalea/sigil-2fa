@@ -41,6 +41,30 @@ final class Password_Limit {
 	 */
 	private const CREDENTIAL_ERRORS = array( 'invalid_username', 'invalid_email', 'incorrect_password' );
 
+	/**
+	 * What the settings screen starts from, in attempts and seconds.
+	 */
+	public const DEFAULTS = array(
+		'attempts'    => 5,
+		// An office, a school or a phone network shares one address, and only
+		// failures count against it, so this can sit well above what one
+		// person mistyping ever reaches.
+		'ip_attempts' => 50,
+		'window'      => 15 * 60,
+		// Each lockout within a day doubles the next, up to this.
+		'max_lockout' => 60 * 60,
+	);
+
+	/**
+	 * The range the settings screen accepts for each limit.
+	 */
+	private const BOUNDS = array(
+		'attempts'    => array( 1, 100 ),
+		'ip_attempts' => array( 1, 10000 ),
+		'window'      => array( 60, 24 * 60 * 60 ),
+		'max_lockout' => array( 60, 7 * 24 * 60 * 60 ),
+	);
+
 	private static ?Password_Limit $instance = null;
 
 	/**
@@ -75,22 +99,14 @@ final class Password_Limit {
 	 * @return array{attempts: int, ip_attempts: int, window: int, max_lockout: int}
 	 */
 	public static function limits(): array {
-		$defaults = array(
-			'attempts'    => 5,
-			// An office, a school or a phone network shares one address, and
-			// only failures count against it, so this can sit well above what
-			// one person mistyping ever reaches.
-			'ip_attempts' => 50,
-			'window'      => 15 * MINUTE_IN_SECONDS,
-			// Each lockout within a day doubles the next, up to this.
-			'max_lockout' => HOUR_IN_SECONDS,
-		);
+		$defaults = Policy::get()['password_limits'];
 
 		/**
 		 * Filter how many failed passwords are allowed before signing in with a
-		 * password is refused for a while.
+		 * password is refused for a while. Runs after Settings → Sigil, so what
+		 * it returns wins over the saved numbers.
 		 *
-		 * @param array{attempts: int, ip_attempts: int, window: int, max_lockout: int} $defaults
+		 * @param array{attempts: int, ip_attempts: int, window: int, max_lockout: int} $defaults The limits saved on the settings screen.
 		 */
 		$filtered = apply_filters( 'sigil_password_limits', $defaults );
 		$filtered = is_array( $filtered ) ? $filtered : array();
@@ -103,6 +119,26 @@ final class Password_Limit {
 		$limits['max_lockout'] = max( $limits['max_lockout'], $limits['window'] );
 
 		return $limits;
+	}
+
+	/**
+	 * Limits as saved: every key present, each within its range, and the
+	 * longest pause never shorter than the first.
+	 *
+	 * @param mixed $limits
+	 * @return array{attempts: int, ip_attempts: int, window: int, max_lockout: int}
+	 */
+	public static function sanitize_limits( $limits ): array {
+		$limits = is_array( $limits ) ? $limits : array();
+
+		$out = array();
+		foreach ( self::DEFAULTS as $key => $default ) {
+			$value       = isset( $limits[ $key ] ) && is_numeric( $limits[ $key ] ) ? (int) $limits[ $key ] : $default;
+			$out[ $key ] = max( self::BOUNDS[ $key ][0], min( self::BOUNDS[ $key ][1], $value ) );
+		}
+		$out['max_lockout'] = max( $out['max_lockout'], $out['window'] );
+
+		return $out;
 	}
 
 	/**

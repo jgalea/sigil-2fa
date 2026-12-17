@@ -1,37 +1,37 @@
-# Copyright (C) 2026 Jean Galea
+# Copyright (C) 2026 RebelCode
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Sigil – Passkeys and Two-Factor Authentication 0.5.7\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sigil-2fa-l10n\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T12:15:30+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-17T08:49:58+00:00\n"
+"Project-Id-Version: Sigil – Passkeys and Two-Factor Authentication 0.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sigil-2fa-limits\n"
 "X-Domain: sigil-2fa\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: sigil-2fa.php
+#: sigil-2fa.php:3
 msgid "Sigil – Passkeys and Two-Factor Authentication"
 msgstr ""
 
 #. Description of the plugin
-#: sigil-2fa.php
+#: sigil-2fa.php:4
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr ""
 
 #. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
+#: sigil-2fa.php:8
+msgid "RebelCode"
 msgstr ""
 
 #. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
 msgstr ""
 
 #. translators: %s: site name
@@ -166,8 +166,8 @@ msgstr ""
 #: includes/class-challenge.php:152
 #: includes/class-challenge.php:183
 #: includes/class-challenge.php:217
-#: includes/class-rest.php:462
-#: includes/class-rest.php:508
+#: includes/class-rest.php:465
+#: includes/class-rest.php:511
 msgid "This verification session has expired. Please log in again."
 msgstr ""
 
@@ -248,7 +248,7 @@ msgstr[1] ""
 
 #: includes/class-enforcement.php:147
 #: includes/class-wizard.php:362
-#: templates/enrol.php:187
+#: templates/enrol.php:181
 msgid "Generate new backup codes"
 msgstr ""
 
@@ -277,119 +277,119 @@ msgstr ""
 msgid "You must be logged in."
 msgstr ""
 
-#: includes/class-enrolment.php:38
-#: includes/class-enrolment.php:139
+#: includes/class-enrolment.php:64
+#: includes/class-enrolment.php:165
 #: templates/enrol.php:45
 msgid "Two-Factor Authentication"
 msgstr ""
 
-#: includes/class-enrolment.php:39
+#: includes/class-enrolment.php:65
 msgid "Two-Factor Auth"
 msgstr ""
 
-#: includes/class-enrolment.php:97
+#: includes/class-enrolment.php:123
 msgid "Authenticator setup QR code"
 msgstr ""
 
-#: includes/class-enrolment.php:98
+#: includes/class-enrolment.php:124
 msgid "Scanning is unavailable here. Enter the secret key manually in your authenticator app."
 msgstr ""
 
-#: includes/class-enrolment.php:108
+#: includes/class-enrolment.php:134
 #: includes/class-settings.php:70
 #: includes/class-wizard.php:207
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/class-enrolment.php:142
+#: includes/class-enrolment.php:168
 #: templates/import.php:95
 msgid "Methods"
 msgstr ""
 
-#: includes/class-enrolment.php:143
+#: includes/class-enrolment.php:169
 msgid "None set up yet."
 msgstr ""
 
-#: includes/class-enrolment.php:147
+#: includes/class-enrolment.php:173
 msgid "Asked for first"
 msgstr ""
 
-#: includes/class-enrolment.php:150
-#: includes/class-policy.php:185
+#: includes/class-enrolment.php:176
+#: includes/class-policy.php:206
 msgid "Trusted devices"
 msgstr ""
 
 #. translators: %d: number of trusted devices
-#: includes/class-enrolment.php:154
+#: includes/class-enrolment.php:180
 #, php-format
 msgid "%d trusted device"
 msgid_plural "%d trusted devices"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-enrolment.php:162
+#: includes/class-enrolment.php:188
 msgid "Manage two-factor authentication"
 msgstr ""
 
-#: includes/class-enrolment.php:164
+#: includes/class-enrolment.php:190
 msgid "Reset two-factor authentication"
 msgstr ""
 
-#: includes/class-enrolment.php:194
+#: includes/class-enrolment.php:220
 msgid "That authentication method is not available for this account."
 msgstr ""
 
-#: includes/class-enrolment.php:209
-#: includes/class-enrolment.php:312
-#: includes/class-enrolment.php:391
-#: includes/class-enrolment.php:430
-#: includes/class-enrolment.php:447
-#: includes/class-enrolment.php:479
-#: includes/class-enrolment.php:497
-#: includes/class-enrolment.php:514
-#: includes/class-enrolment.php:535
+#: includes/class-enrolment.php:235
+#: includes/class-enrolment.php:338
+#: includes/class-enrolment.php:417
+#: includes/class-enrolment.php:456
+#: includes/class-enrolment.php:473
+#: includes/class-enrolment.php:505
+#: includes/class-enrolment.php:523
+#: includes/class-enrolment.php:540
+#: includes/class-enrolment.php:561
 msgid "You are not allowed to change two-factor methods for this user."
 msgstr ""
 
-#: includes/class-enrolment.php:221
-#: includes/class-enrolment.php:235
-#: includes/class-enrolment.php:324
+#: includes/class-enrolment.php:247
+#: includes/class-enrolment.php:261
+#: includes/class-enrolment.php:350
 msgid "Unknown authentication method."
 msgstr ""
 
-#: includes/class-enrolment.php:332
+#: includes/class-enrolment.php:358
 msgid "That authentication method is not set up."
 msgstr ""
 
-#: includes/class-enrolment.php:349
+#: includes/class-enrolment.php:375
 msgid "You cannot remove your last authentication method while two-factor authentication is required."
 msgstr ""
 
-#: includes/class-enrolment.php:403
+#: includes/class-enrolment.php:429
 msgid "That passkey is not registered on this account."
 msgstr ""
 
-#: includes/class-enrolment.php:545
+#: includes/class-enrolment.php:571
 msgid "Backup codes are not available."
 msgstr ""
 
-#: includes/class-enrolment.php:565
+#: includes/class-enrolment.php:591
 msgid "You can only confirm your own account."
 msgstr ""
 
-#: includes/class-enrolment.php:601
+#: includes/class-enrolment.php:627
 msgid "You can only forget the devices trusted on your own account."
 msgstr ""
 
-#: includes/class-enrolment.php:758
+#: includes/class-enrolment.php:784
 msgid "Password"
 msgstr ""
 
-#: includes/class-enrolment.php:763
+#: includes/class-enrolment.php:789
 msgid "Or a code from your authenticator app"
 msgstr ""
 
-#: includes/class-enrolment.php:770
+#: includes/class-enrolment.php:796
 msgid "Confirm"
 msgstr ""
 
@@ -496,7 +496,7 @@ msgid "This account uses two-factor authentication. Sign in from the login page.
 msgstr ""
 
 #. translators: %d: minutes
-#: includes/class-password-limit.php:399
+#: includes/class-password-limit.php:435
 #, php-format
 msgid "Too many failed sign-in attempts. Try again in about %d minute."
 msgid_plural "Too many failed sign-in attempts. Try again in about %d minutes."
@@ -530,52 +530,61 @@ msgstr ""
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: includes/class-policy.php:145
+#: includes/class-policy.php:153
 msgid "Requiring two-factor authentication"
 msgstr ""
 
-#: includes/class-policy.php:146
+#: includes/class-policy.php:154
 msgid "Requiring it for all users"
 msgstr ""
 
-#: includes/class-policy.php:147
+#: includes/class-policy.php:155
 #: templates/settings.php:176
 msgid "Passwordless sign-in"
 msgstr ""
 
-#: includes/class-policy.php:148
+#: includes/class-policy.php:156
+#: templates/settings.php:197
 msgid "Password attempt limits"
 msgstr ""
 
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr ""
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr ""
+
 #. translators: %s: role slug
-#: includes/class-policy.php:161
+#: includes/class-policy.php:182
 #, php-format
 msgid "Requiring it for the %s role"
 msgstr ""
 
 #. translators: %s: role slug
-#: includes/class-policy.php:168
+#: includes/class-policy.php:189
 #, php-format
 msgid "Blocking application passwords for the %s role"
 msgstr ""
 
-#: includes/class-policy.php:176
+#: includes/class-policy.php:197
 msgid "The minimum capability rule"
 msgstr ""
 
-#: includes/class-policy.php:181
+#: includes/class-policy.php:202
 msgid "Accepting email codes without setup"
 msgstr ""
 
-#: includes/class-policy.php:189
+#: includes/class-policy.php:210
 msgid "How long a device stays trusted"
 msgstr ""
 
-#: includes/class-policy.php:194
+#: includes/class-policy.php:215
 msgid "Which roles can trust a device"
 msgstr ""
 
-#: includes/class-policy.php:266
+#: includes/class-policy.php:287
 msgid "Nothing was saved. This would require two-factor authentication for your own account, and you have not set up a method yet, so you would be locked out. Set up a passkey or an authenticator app first, then try again."
 msgstr ""
 
@@ -640,15 +649,15 @@ msgid ""
 "If you did not expect this change, contact a site administrator immediately."
 msgstr ""
 
-#: includes/class-rest.php:424
+#: includes/class-rest.php:427
 msgid "No role on this site has that capability, so the rule would cover nobody."
 msgstr ""
 
-#: includes/class-rest.php:583
+#: includes/class-rest.php:586
 msgid "Too many sign-in attempts from this address. Please wait a few minutes and try again."
 msgstr ""
 
-#: includes/class-rest.php:590
+#: includes/class-rest.php:593
 msgid "Signing in with a passkey alone is not available on this site."
 msgstr ""
 
@@ -863,7 +872,7 @@ msgid "I have saved them, continue"
 msgstr ""
 
 #: includes/class-wizard.php:351
-#: templates/enrol.php:202
+#: templates/enrol.php:196
 msgid "Generate backup codes"
 msgstr ""
 
@@ -1220,61 +1229,61 @@ msgstr ""
 msgid "Authentication methods"
 msgstr ""
 
-#: templates/enrol.php:140
+#: templates/enrol.php:134
 msgid "On"
 msgstr ""
 
-#: templates/enrol.php:160
+#: templates/enrol.php:154
 msgid "Confirm it is you"
 msgstr ""
 
-#: templates/enrol.php:162
+#: templates/enrol.php:156
 msgid "Before adding, replacing or removing a sign-in method, confirm it is you with your password or one of your current methods. Signing in again works too."
 msgstr ""
 
-#: templates/enrol.php:191
+#: templates/enrol.php:185
 msgid "Generating new codes invalidates any codes you still have written down."
 msgstr ""
 
-#: templates/enrol.php:210
+#: templates/enrol.php:204
 msgid "This method is set up on your account."
 msgstr ""
 
-#: templates/enrol.php:218
+#: templates/enrol.php:212
 msgid "This is the method you are asked for first."
 msgstr ""
 
-#: templates/enrol.php:225
+#: templates/enrol.php:219
 msgid "Ask for this one first"
 msgstr ""
 
-#: templates/enrol.php:236
+#: templates/enrol.php:230
 msgid "Remove all passkeys"
 msgstr ""
 
-#: templates/enrol.php:236
+#: templates/enrol.php:230
 msgid "Remove this method"
 msgstr ""
 
-#: templates/enrol.php:241
+#: templates/enrol.php:235
 msgid "You can register another passkey below."
 msgstr ""
 
 #. translators: %s: method label
-#: templates/enrol.php:264
+#: templates/enrol.php:258
 #, php-format
 msgid "Enable %s"
 msgstr ""
 
 #. translators: %d: number of trusted devices
-#: templates/enrol.php:289
+#: templates/enrol.php:283
 #, php-format
 msgid "%d device skips the second step when you sign in."
 msgid_plural "%d devices skip the second step when you sign in."
 msgstr[0] ""
 msgstr[1] ""
 
-#: templates/enrol.php:295
+#: templates/enrol.php:289
 msgid "Forget trusted devices"
 msgstr ""
 
@@ -1475,7 +1484,7 @@ msgid "Roles that must enrol"
 msgstr ""
 
 #: templates/settings.php:122
-#: templates/settings.php:205
+#: templates/settings.php:237
 msgid "No roles found."
 msgstr ""
 
@@ -1511,70 +1520,105 @@ msgstr ""
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr ""
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
+#: templates/settings.php:199
+msgid "Pause an account after"
 msgstr ""
 
-#: templates/settings.php:202
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr ""
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr ""
+
+#: templates/settings.php:206
+#: templates/settings.php:211
+msgid "minutes"
+msgstr ""
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr ""
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr ""
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr ""
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr ""
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr ""
+
+#: templates/settings.php:234
 msgid "Disable application passwords"
 msgstr ""
 
-#: templates/settings.php:221
+#: templates/settings.php:253
 msgid "Blocks creating and using application passwords for the selected roles. Use this when interactive 2FA alone is not enough for that role."
 msgstr ""
 
-#: templates/settings.php:228
+#: templates/settings.php:260
 msgid "Remember this device"
 msgstr ""
 
-#: templates/settings.php:232
+#: templates/settings.php:264
 msgid "Let people skip the second step on a device they trust"
 msgstr ""
 
-#: templates/settings.php:235
+#: templates/settings.php:267
 msgid "Trusted for"
 msgstr ""
 
-#: templates/settings.php:237
+#: templates/settings.php:269
 msgid "days"
 msgstr ""
 
-#: templates/settings.php:241
+#: templates/settings.php:273
 msgid "Roles that may trust a device"
 msgstr ""
 
-#: templates/settings.php:242
+#: templates/settings.php:274
 msgid "Roles that may trust a device. Leave all unticked to allow every role."
 msgstr ""
 
-#: templates/settings.php:257
+#: templates/settings.php:289
 msgid "Trust ends when someone changes their password or their methods."
 msgstr ""
 
 #. translators: %d: number of accounts that currently have trusted devices
-#: templates/settings.php:266
+#: templates/settings.php:298
 #, php-format
 msgid "Forget the trusted devices of every user (%d account has some)"
 msgid_plural "Forget the trusted devices of every user (%d accounts have some)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: templates/settings.php:277
+#: templates/settings.php:309
 msgid "Accounts with nothing set up"
 msgstr ""
 
-#: templates/settings.php:281
+#: templates/settings.php:313
 msgid "Use email codes for accounts with nothing set up"
 msgstr ""
 
-#: templates/settings.php:284
+#: templates/settings.php:316
 msgid "Counts an account's own email address as a second factor, so a required policy never meets a wall. It is the weakest method and sorts last: anyone with a passkey or an authenticator is still challenged with that."
 msgstr ""
 
-#: templates/settings.php:291
+#: templates/settings.php:323
 msgid "Authenticator secrets are encrypted with a key derived from your WordPress salts. Define SIGIL_KEY in wp-config.php to keep them readable when the salts are rotated."
 msgstr ""
 
-#: templates/settings.php:294
+#: templates/settings.php:326
 msgid "Save settings"
 msgstr ""

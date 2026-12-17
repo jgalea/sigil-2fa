@@ -24,16 +24,6 @@ msgstr "Sigil – Passkey e autenticazione a due fattori"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "Autenticazione a due fattori per gli accessi a WordPress: passkey, app di autenticazione, codici di ripristino e codici via email, con applicazione per ruolo, supporto multisito e ripristino dell'account."
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1409,10 +1399,6 @@ msgstr "Limita i tentativi di inserimento della password"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "Sospendi l'accesso con password per un account o un indirizzo dopo ripetute password errate"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "Cinque password errate per un account lo sospendono per 15 minuti, più a lungo se il problema si ripete, fino a un massimo di un'ora. L'accesso con una passkey continua a funzionare. Disattiva questa opzione se un altro plugin o il tuo hosting limita già i tentativi di accesso."
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "Disabilita le password delle applicazioni"
@@ -1475,3 +1461,59 @@ msgstr "I segreti dell'app di autenticazione sono cifrati con una chiave derivat
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "Salva le impostazioni"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "Quante password errate sono consentite"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "Quanto dura una sospensione dell'accesso"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "Sospendi un account dopo"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "password errate"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "La prima sospensione dura"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "minuti"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "Sospensione più lunga"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "Sospendi un indirizzo IP dopo"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "password errate, su tutti gli account"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Ogni sospensione nello stesso giorno dura il doppio della precedente, fino alla sospensione più lunga. In uffici, scuole e reti mobili molte persone condividono un unico indirizzo IP, quindi mantieni il limite per indirizzo ben al di sopra di quello per account. L'accesso con una passkey continua a funzionare durante una sospensione. Disattiva questa opzione se un altro plugin o il tuo hosting limita già i tentativi di accesso."
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "Del codice su questo sito modifica questi valori tramite il filtro %s, che ha la precedenza su quanto salvato qui."

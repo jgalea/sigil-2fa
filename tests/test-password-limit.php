@@ -184,6 +184,106 @@ class Test_Password_Limit extends WP_UnitTestCase {
 		$this->assertLimited( wp_authenticate( $user->user_login, self::PASS ) );
 	}
 
+	public function test_the_limits_saved_in_settings_apply(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 3 ) ) );
+		$user = $this->user();
+
+		$this->fail_times( $user->user_login, 2 );
+		$this->assertInstanceOf( WP_User::class, wp_authenticate( $user->user_login, self::PASS ), 'two wrong passwords are under the saved limit' );
+
+		$this->fail_times( $user->user_login, 3 );
+		$this->assertLimited( wp_authenticate( $user->user_login, self::PASS ) );
+	}
+
+	public function test_the_saved_pause_lengths_apply(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'window' => 2 * MINUTE_IN_SECONDS, 'max_lockout' => 3 * MINUTE_IN_SECONDS ) ) );
+		$user = $this->user();
+
+		$lengths = array();
+		for ( $round = 0; $round < 2; $round++ ) {
+			$this->fail_times( $user->user_login, 6 );
+			$lengths[] = self::account_expiry( $user->user_login ) - time();
+			self::age_out( $user->user_login );
+		}
+
+		$this->assertEqualsWithDelta( 2 * MINUTE_IN_SECONDS, $lengths[0], 5 );
+		$this->assertEqualsWithDelta( 3 * MINUTE_IN_SECONDS, $lengths[1], 5, 'doubling stops at the saved ceiling' );
+	}
+
+	public function test_the_filter_still_wins_over_the_saved_limits(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 10 ) ) );
+		$this->limits( array( 'attempts' => 2 ) );
+
+		$this->assertSame( 2, \Sigil\Password_Limit::limits()['attempts'] );
+	}
+
+	public function test_the_filter_is_handed_the_saved_limits(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 7 ) ) );
+		$seen = null;
+		add_filter(
+			'sigil_password_limits',
+			static function ( $limits ) use ( &$seen ) {
+				$seen = $limits;
+				return $limits;
+			}
+		);
+
+		\Sigil\Password_Limit::limits();
+
+		$this->assertSame( 7, $seen['attempts'] );
+	}
+
+	public function test_saved_limits_stay_within_range(): void {
+		\Sigil\Policy::update(
+			array(
+				'password_limits' => array(
+					'attempts'    => 0,
+					'ip_attempts' => 999999,
+					'window'      => 5,
+					'max_lockout' => 1,
+				),
+			)
+		);
+
+		$this->assertSame(
+			array(
+				'attempts'    => 1,
+				'ip_attempts' => 10000,
+				'window'      => MINUTE_IN_SECONDS,
+				'max_lockout' => MINUTE_IN_SECONDS,
+			),
+			\Sigil\Policy::get()['password_limits']
+		);
+	}
+
+	public function test_the_longest_pause_is_never_shorter_than_the_first(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'window' => HOUR_IN_SECONDS, 'max_lockout' => 10 * MINUTE_IN_SECONDS ) ) );
+
+		$this->assertSame( HOUR_IN_SECONDS, \Sigil\Policy::get()['password_limits']['max_lockout'] );
+	}
+
+	public function test_a_partial_change_keeps_the_other_limits(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 8, 'ip_attempts' => 80 ) ) );
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 4 ) ) );
+
+		$this->assertSame( 4, \Sigil\Policy::get()['password_limits']['attempts'] );
+		$this->assertSame( 80, \Sigil\Policy::get()['password_limits']['ip_attempts'] );
+	}
+
+	public function test_the_defaults_are_unchanged_for_existing_sites(): void {
+		\Sigil\Network::update_option( \Sigil\Policy::OPTION_KEY, array( 'enabled' => true, 'limit_passwords' => true ) );
+
+		$this->assertSame(
+			array(
+				'attempts'    => 5,
+				'ip_attempts' => 50,
+				'window'      => 15 * MINUTE_IN_SECONDS,
+				'max_lockout' => HOUR_IN_SECONDS,
+			),
+			\Sigil\Password_Limit::limits()
+		);
+	}
+
 	public function test_switched_off_nothing_is_limited(): void {
 		\Sigil\Policy::update( array( 'limit_passwords' => false ) );
 		$user = $this->user();

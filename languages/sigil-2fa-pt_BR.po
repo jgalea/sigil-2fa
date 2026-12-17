@@ -24,16 +24,6 @@ msgstr "Sigil – Passkeys e autenticação de dois fatores"
 msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
 msgstr "Autenticação de dois fatores para logins do WordPress: passkeys, aplicativos autenticadores, códigos de recuperação e códigos por e-mail, com exigência por função, suporte a multisite e recuperação de conta."
 
-#. Author of the plugin
-#: sigil-2fa.php
-msgid "Jean Galea"
-msgstr "Jean Galea"
-
-#. Author URI of the plugin
-#: sigil-2fa.php
-msgid "https://jeangalea.com"
-msgstr "https://jeangalea.com"
-
 #. translators: %s: site name
 #: includes/class-alerts.php:57
 msgid "Two-factor settings were loosened on %s"
@@ -1409,10 +1399,6 @@ msgstr "Limitar tentativas de senha"
 msgid "Pause password sign-in for an account or address after repeated wrong passwords"
 msgstr "Pausar o login com senha de uma conta ou endereço após várias senhas incorretas"
 
-#: templates/settings.php:196
-msgid "Five wrong passwords for an account pause it for 15 minutes, longer if it keeps happening, up to an hour. Signing in with a passkey still works. Turn this off if another plugin or your host already limits login attempts."
-msgstr "Cinco senhas incorretas em uma conta a pausam por 15 minutos, por mais tempo se continuar acontecendo, até no máximo uma hora. O login com passkey continua funcionando. Desative isso se outro plugin ou sua hospedagem já limita as tentativas de login."
-
 #: templates/settings.php:202
 msgid "Disable application passwords"
 msgstr "Desabilitar senhas da aplicação"
@@ -1475,3 +1461,59 @@ msgstr "Os segredos do autenticador são criptografados com uma chave derivada d
 #: templates/settings.php:294
 msgid "Save settings"
 msgstr "Salvar configurações"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "Quantas senhas incorretas são permitidas"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "Quanto tempo dura uma pausa de login"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "Pausar uma conta após"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "senhas incorretas"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "A primeira pausa dura"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "minutos"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "Pausa mais longa"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "Pausar um endereço IP após"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "senhas incorretas, somando todas as contas"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "Cada pausa no mesmo dia dura o dobro da anterior, até a pausa mais longa. Em escritórios, escolas e redes móveis muitas pessoas compartilham um único endereço IP, então mantenha o limite por endereço bem acima do limite por conta. O login com passkey continua funcionando durante uma pausa. Desative isso se outro plugin ou sua hospedagem já limita as tentativas de login."
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "Um código neste site altera esses valores pelo filtro %s, que tem prioridade sobre o que é salvo aqui."
