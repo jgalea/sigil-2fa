@@ -4,7 +4,7 @@ Tags: two-factor, 2fa, passkeys, authentication, security
 Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.8
+Stable tag: 0.5.9
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -143,6 +143,9 @@ Yes. Sigil imports from Two Factor (including passkeys from the WebAuthn Provide
 Yes. Settings → Sigil lets you pick exactly which roles are required, and set a grace period so people are prompted to enrol rather than locked out immediately.
 
 == Changelog ==
+
+= 0.5.9 =
+* Fixed: the German, Spanish, French, Italian, Japanese, Dutch and Portuguese translations now ship with the plugin.
 
 = 0.5.8 =
 * New: set how many wrong passwords pause an account or an IP address, and how long the pauses last, under Settings → Sigil. The `sigil_password_limits` filter still works and takes priority.
