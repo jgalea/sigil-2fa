@@ -1,5 +1,5 @@
 === Sigil – Passkeys and Two-Factor Authentication ===
-Contributors: jeangalea
+Contributors: rebelcode, jeangalea
 Tags: two-factor, 2fa, passkeys, authentication, security
 Requires at least: 6.9
 Tested up to: 7.2
@@ -112,7 +112,7 @@ Use one of the backup codes shown when you first set up 2FA. If you did not keep
 
 = Someone keeps guessing my password and now I can't sign in. =
 
-After five wrong passwords, password sign-in for that account pauses for 15 minutes, longer if it keeps happening, up to an hour. A passkey still signs you in during the pause. To reopen it straight away, anyone with server access runs `wp sigil unlock <your-username>`. Add `--ip=<address>` to clear an address that was paused too, and `--challenge` to clear wrong second-factor codes as well. A device you've told Sigil to remember also gets past the pause with the right password. Behind a proxy or CDN every visitor can share the proxy's address, so return the real visitor address from the `sigil_client_ip` filter, and only when your proxy sets it.
+After five wrong passwords, password sign-in for that account pauses for 15 minutes, longer if it keeps happening, up to an hour. You can change all of these numbers under Settings → Sigil → Limit password attempts. A passkey still signs you in during the pause. To reopen it straight away, anyone with server access runs `wp sigil unlock <your-username>`. Add `--ip=<address>` to clear an address that was paused too, and `--challenge` to clear wrong second-factor codes as well. A device you've told Sigil to remember also gets past the pause with the right password. Behind a proxy or CDN every visitor can share the proxy's address, so return the real visitor address from the `sigil_client_ip` filter, and only when your proxy sets it.
 
 = Does the plugin require an external account or service? =
 
@@ -145,6 +145,7 @@ Yes. Settings → Sigil lets you pick exactly which roles are required, and set 
 == Changelog ==
 
 = 0.5.8 =
+* New: set how many wrong passwords pause an account or an IP address, and how long the pauses last, under Settings → Sigil. The `sigil_password_limits` filter still works and takes priority.
 * New: translations for German, Spanish, French, Italian, Japanese, Dutch, Brazilian Portuguese and European Portuguese ship with the plugin.
 * Fixed: the Two-Factor Authentication screen showed a PHP deprecation notice to people who can't list users, such as editors, on PHP 8.1 and later.
 

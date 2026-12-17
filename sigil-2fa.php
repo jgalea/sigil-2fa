@@ -5,8 +5,8 @@
  * Version: 0.5.8
  * Requires at least: 6.9
  * Requires PHP: 7.4
- * Author: Jean Galea
- * Author URI: https://jeangalea.com
+ * Author: RebelCode
+ * Author URI: https://rebelcode.com
  * License: GPL-3.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain: sigil-2fa
