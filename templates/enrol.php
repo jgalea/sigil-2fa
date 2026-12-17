@@ -124,13 +124,7 @@ $post_url      = admin_url( 'admin-post.php' );
 				$id      = $provider->id();
 				$is_on   = $id === $active;
 				$tab_url = $is_setup_page
-					? add_query_arg(
-						array(
-							'page'   => \Sigil\Enrolment::PAGE_SLUG,
-							'method' => $id,
-						),
-						admin_url( 'users.php' )
-					)
+					? add_query_arg( 'method', $id, \Sigil\Enrolment::page_url() )
 					: add_query_arg( 'method', $id );
 				?>
 				<li>

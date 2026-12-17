@@ -200,7 +200,7 @@ final class Alerts {
 		}
 
 		/** This filter is documented in includes/class-enforcement.php */
-		$setup_url = apply_filters( 'sigil_setup_url', admin_url( 'users.php?page=' . Enrolment::PAGE_SLUG ) );
+		$setup_url = apply_filters( 'sigil_setup_url', Enrolment::page_url( $user_id ) );
 
 		$subject = sprintf(
 			/* translators: %s: site name */

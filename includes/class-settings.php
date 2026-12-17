@@ -148,6 +148,27 @@ final class Settings {
 			'limit_passwords'     => ! empty( $raw['limit_passwords'] ),
 		);
 
+		// The screen asks for minutes; the policy keeps seconds. A field left
+		// blank keeps what was saved.
+		if ( isset( $raw['password_limits'] ) && is_array( $raw['password_limits'] ) ) {
+			$fields = array(
+				'attempts'            => array( 'attempts', 1 ),
+				'ip_attempts'         => array( 'ip_attempts', 1 ),
+				'window_minutes'      => array( 'window', MINUTE_IN_SECONDS ),
+				'max_lockout_minutes' => array( 'max_lockout', MINUTE_IN_SECONDS ),
+			);
+			$limits = array();
+			foreach ( $fields as $field => list( $key, $unit ) ) {
+				$value = isset( $raw['password_limits'][ $field ] ) && is_scalar( $raw['password_limits'][ $field ] ) ? trim( (string) $raw['password_limits'][ $field ] ) : '';
+				if ( '' !== $value && is_numeric( $value ) ) {
+					$limits[ $key ] = absint( $value ) * $unit;
+				}
+			}
+			if ( array() !== $limits ) {
+				$patch['password_limits'] = $limits;
+			}
+		}
+
 		if ( Policy::would_lock_out( get_current_user_id(), $patch ) ) {
 			wp_safe_redirect( add_query_arg( 'lockout', '1', Network::settings_url() ) );
 			exit;

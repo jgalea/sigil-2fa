@@ -1,0 +1,1511 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Sigil – Passkeys and Two-Factor Authentication 0.5.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sigil-2fa-l10n\n"
+"POT-Creation-Date: 2026-12-14T12:15:30+00:00\n"
+"PO-Revision-Date: 2026-12-14 12:00+0000\n"
+"Last-Translator: Sigil translation team\n"
+"Language-Team: ja_JP\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: sigil-2fa\n"
+
+#. Plugin Name of the plugin
+#: sigil-2fa.php
+msgid "Sigil – Passkeys and Two-Factor Authentication"
+msgstr "Sigil – パスキーと2要素認証"
+
+#. Description of the plugin
+#: sigil-2fa.php
+msgid "Two-factor authentication for WordPress logins: passkeys, authenticator apps, backup codes and email codes, with per-role enforcement, multisite support and account recovery."
+msgstr "WordPress のログイン用2要素認証プラグイン。パスキー、認証アプリ、リカバリコード、メールコードに対応し、ロール別の必須設定、マルチサイト、アカウントの復旧にも対応しています。"
+
+#. translators: %s: site name
+#: includes/class-alerts.php:57
+msgid "Two-factor settings were loosened on %s"
+msgstr "%s で2要素認証の設定が緩和されました"
+
+#. translators: 1: site name, 2: username, 3: list of what was switched off, 4: where the request came from
+#: includes/class-alerts.php:62
+msgid ""
+"%2$s changed the two-factor settings on %1$s. Switched off:\n"
+"\n"
+"%3$s\n"
+"\n"
+"%4$s\n"
+"\n"
+"If this wasn't you or someone you know, sign in, check the settings, and change your password."
+msgstr ""
+"%1$s の2要素認証の設定が %2$s によって変更されました。無効になった項目:\n"
+"\n"
+"%3$s\n"
+"\n"
+"%4$s\n"
+"\n"
+"ご自身や心当たりのある方による操作でない場合は、ログインして設定を確認し、パスワードを変更してください。"
+
+#: includes/class-alerts.php:64
+msgid "A background process"
+msgstr "バックグラウンド処理"
+
+#. translators: %s: display name of the person who made the change
+#: includes/class-alerts.php:144
+msgid "Changed by %s, not from your own account."
+msgstr "変更者: %s (ご自身のアカウントからの操作ではありません)。"
+
+#. translators: %s: site name
+#: includes/class-alerts.php:156
+msgid "Your sign-in methods changed on %s"
+msgstr "%s のログイン方法が変更されました"
+
+#. translators: 1: site name, 2: list of changes, 3: request origin
+#: includes/class-alerts.php:162
+msgid ""
+"The two-factor methods on your %1$s account were changed.\n"
+"\n"
+"%2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"If this was not you, change your password and contact a site administrator immediately: someone with your password can use a second factor of their own to keep access."
+msgstr ""
+"%1$s アカウントの2要素認証の方法が変更されました。\n"
+"\n"
+"%2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"心当たりがない場合は、すぐにパスワードを変更し、サイト管理者に連絡してください。パスワードを知っている第三者が、自分用の第2要素を登録してアクセスを維持できる可能性があります。"
+
+#. translators: %s: site name
+#: includes/class-alerts.php:207
+msgid "Set up two-factor authentication on %s"
+msgstr "%s で2要素認証を設定してください"
+
+#: includes/class-alerts.php:212
+msgid "You need to do this before your next sign-in."
+msgstr "次回のログインまでに設定を完了する必要があります。"
+
+#. translators: %s: human-readable time difference, e.g. "6 days"
+#: includes/class-alerts.php:216
+msgid "You have %s to do this."
+msgstr "設定の期限は %s です。"
+
+#. translators: 1: site name, 2: how long they have, 3: setup URL
+#: includes/class-alerts.php:223
+msgid ""
+"%1$s now requires a second step when you sign in.\n"
+"\n"
+"%2$s After that you will be asked to set it up before you can continue.\n"
+"\n"
+"Set it up here:\n"
+"%3$s"
+msgstr ""
+"%1$s では、ログイン時に追加の認証ステップが必要になりました。\n"
+"\n"
+"%2$s 期限を過ぎると、続行する前に設定を求められます。\n"
+"\n"
+"設定はこちらから行えます:\n"
+"%3$s"
+
+#: includes/class-alerts.php:245
+msgid "The request origin could not be determined."
+msgstr "リクエスト元を特定できませんでした。"
+
+#. translators: %s: IP address
+#: includes/class-alerts.php:250
+msgid "Requested from %s, which may be a proxy rather than the device itself."
+msgstr "リクエスト元は %s です。端末自体ではなく、プロキシである可能性があります。"
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:274
+msgid "A passkey named \"%s\" was added. It was registered for you, so it only works after your password."
+msgstr "「%s」という名前のパスキーが追加されました。このパスキーはあなたのために登録されたもので、パスワード入力後にのみ使用できます。"
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:279
+msgid "A passkey named \"%s\" was added."
+msgstr "「%s」という名前のパスキーが追加されました。"
+
+#. translators: %s: passkey label
+#: includes/class-alerts.php:286
+msgid "A passkey named \"%s\" was removed."
+msgstr "「%s」という名前のパスキーが削除されました。"
+
+#: includes/class-alerts.php:292
+msgid "Your authenticator app was replaced with a new one."
+msgstr "認証アプリが新しいものに置き換えられました。"
+
+#: includes/class-alerts.php:295
+msgid "New backup codes were generated, and the old ones stopped working."
+msgstr "新しいリカバリコードが生成され、古いコードは使用できなくなりました。"
+
+#. translators: %s: comma-separated list of method names
+#: includes/class-alerts.php:311
+msgid "Added: %s"
+msgstr "追加: %s"
+
+#. translators: %s: comma-separated list of method names
+#: includes/class-alerts.php:318
+msgid "Removed: %s"
+msgstr "削除: %s"
+
+#: includes/class-app-passwords.php:68
+msgid "This account uses two-factor authentication. Use an application password for API access."
+msgstr "このアカウントでは2要素認証が使われています。API アクセスにはアプリケーションパスワードを使用してください。"
+
+#: includes/class-challenge.php:144 includes/class-challenge.php:152 includes/class-challenge.php:183 includes/class-challenge.php:217 includes/class-rest.php:462 includes/class-rest.php:508
+msgid "This verification session has expired. Please log in again."
+msgstr "この認証セッションの有効期限が切れました。もう一度ログインしてください。"
+
+#: includes/class-challenge.php:167 includes/class-passwordless.php:392 includes/class-step-up.php:409
+msgid "Too many failed attempts. Please wait before trying again."
+msgstr "失敗した回数が多すぎます。しばらく待ってからもう一度お試しください。"
+
+#: includes/class-challenge.php:189 includes/class-challenge.php:193
+msgid "Verification failed."
+msgstr "認証に失敗しました。"
+
+#: includes/class-challenge.php:222
+msgid "Email codes are not set up for this account."
+msgstr "このアカウントではメールコードが設定されていません。"
+
+#. translators: %d: seconds
+#: includes/class-challenge.php:231
+msgid "Please wait %d second before asking for another code."
+msgid_plural "Please wait %d seconds before asking for another code."
+msgstr[0] "別のコードをリクエストするには、%d秒お待ちください。"
+
+#: includes/class-challenge.php:239
+msgid "The code could not be sent. Please try again."
+msgstr "コードを送信できませんでした。もう一度お試しください。"
+
+#: includes/class-challenge.php:349
+msgid "Your sign-in session ended. Please sign in again."
+msgstr "ログインセッションが終了しました。もう一度ログインしてください。"
+
+#: includes/class-challenge.php:383 includes/class-challenge.php:399
+msgid "Verification failed. Please try again."
+msgstr "認証に失敗しました。もう一度お試しください。"
+
+#: includes/class-challenge.php:393
+msgid "A new code is on its way."
+msgstr "新しいコードを送信しています。"
+
+#: includes/class-challenge.php:458
+msgid "You have logged in successfully."
+msgstr "ログインに成功しました。"
+
+#: includes/class-challenge.php:622 includes/class-woocommerce.php:130 templates/challenge.php:37 templates/challenge.php:65
+msgid "Two-factor authentication"
+msgstr "2要素認証"
+
+#. translators: %s: URL of the two-factor page
+#: includes/class-credential-changes.php:75
+msgid "Confirm it is you before changing your password or email: %s"
+msgstr "パスワードやメールアドレスを変更する前に、本人確認を行ってください: %s"
+
+#. translators: %s: human-readable duration, e.g. "5 minutes"
+#: includes/class-enforcement.php:99
+msgid "This server's clock looks about %s out of step with authenticator apps, which will reject codes that are actually correct. Ask your host to check NTP."
+msgstr "このサーバーの時刻が認証アプリと約 %s ずれているようです。そのため、正しいコードでも認証アプリ側で拒否される場合があります。ホスティング会社に NTP の設定を確認するよう依頼してください。"
+
+#: includes/class-enforcement.php:117
+msgid "Sigil could not read an authenticator secret it needed. This usually follows a change to the WordPress salts in wp-config.php. Restore the previous salts, or ask the affected people to set up their authenticator again. Defining SIGIL_KEY in wp-config.php keeps secrets readable through future salt changes."
+msgstr "Sigil は必要な認証アプリのシークレットを読み取れませんでした。多くの場合、wp-config.php の WordPress ソルトを変更したことが原因です。以前のソルトに戻すか、対象のユーザーに認証アプリを再設定してもらってください。wp-config.php で SIGIL_KEY を定義しておくと、今後ソルトを変更してもシークレットを読み取れます。"
+
+#. translators: %d: number of unused backup codes
+#: includes/class-enforcement.php:143
+msgid "You have %d backup code left."
+msgid_plural "You have %d backup codes left."
+msgstr[0] "リカバリコードが残り%d個です。"
+
+#: includes/class-enforcement.php:147 includes/class-wizard.php:362 templates/enrol.php:187
+msgid "Generate new backup codes"
+msgstr "新しいリカバリコードを生成"
+
+#: includes/class-enforcement.php:179
+msgid "Two-factor authentication is required for your account. You have 1 day left to set it up."
+msgstr "お使いのアカウントでは2要素認証が必須です。設定の期限まであと1日です。"
+
+#. translators: %d: days remaining in the grace period
+#: includes/class-enforcement.php:183
+msgid "Two-factor authentication is required for your account. You have %d days left to set it up."
+msgstr "お使いのアカウントでは2要素認証が必須です。設定の期限まであと%d日です。"
+
+#: includes/class-enforcement.php:190
+msgid "Set up 2FA now"
+msgstr "今すぐ2要素認証を設定"
+
+#: includes/class-enforcement.php:191 includes/class-import-migration.php:77 includes/class-wizard.php:158
+msgid "Dismiss"
+msgstr "閉じる"
+
+#: includes/class-enforcement.php:197 includes/providers/class-passkey.php:639
+msgid "You must be logged in."
+msgstr "ログインが必要です。"
+
+#: includes/class-enrolment.php:38 includes/class-enrolment.php:139 templates/enrol.php:45
+msgid "Two-Factor Authentication"
+msgstr "2要素認証"
+
+#: includes/class-enrolment.php:39
+msgid "Two-Factor Auth"
+msgstr "2要素認証"
+
+#: includes/class-enrolment.php:97
+msgid "Authenticator setup QR code"
+msgstr "認証アプリ設定用の QR コード"
+
+#: includes/class-enrolment.php:98
+msgid "Scanning is unavailable here. Enter the secret key manually in your authenticator app."
+msgstr "ここではスキャンできません。認証アプリに秘密鍵を手動で入力してください。"
+
+#: includes/class-enrolment.php:108 includes/class-settings.php:70 includes/class-wizard.php:207
+msgid "You do not have permission to access this page."
+msgstr "このページにアクセスする権限がありません。"
+
+#: includes/class-enrolment.php:142 templates/import.php:95
+msgid "Methods"
+msgstr "認証方法"
+
+#: includes/class-enrolment.php:143
+msgid "None set up yet."
+msgstr "まだ設定されていません。"
+
+#: includes/class-enrolment.php:147
+msgid "Asked for first"
+msgstr "最初に要求"
+
+#: includes/class-enrolment.php:150 includes/class-policy.php:185
+msgid "Trusted devices"
+msgstr "信頼済みの端末"
+
+#. translators: %d: number of trusted devices
+#: includes/class-enrolment.php:154
+msgid "%d trusted device"
+msgid_plural "%d trusted devices"
+msgstr[0] "信頼済みの端末が%d台"
+
+#: includes/class-enrolment.php:162
+msgid "Manage two-factor authentication"
+msgstr "2要素認証を管理"
+
+#: includes/class-enrolment.php:164
+msgid "Reset two-factor authentication"
+msgstr "2要素認証をリセット"
+
+#: includes/class-enrolment.php:194
+msgid "That authentication method is not available for this account."
+msgstr "この認証方法はこのアカウントでは利用できません。"
+
+#: includes/class-enrolment.php:209 includes/class-enrolment.php:312 includes/class-enrolment.php:391 includes/class-enrolment.php:430 includes/class-enrolment.php:447 includes/class-enrolment.php:479 includes/class-enrolment.php:497 includes/class-enrolment.php:514 includes/class-enrolment.php:535
+msgid "You are not allowed to change two-factor methods for this user."
+msgstr "このユーザーの2要素認証の方法を変更する権限がありません。"
+
+#: includes/class-enrolment.php:221 includes/class-enrolment.php:235 includes/class-enrolment.php:324
+msgid "Unknown authentication method."
+msgstr "不明な認証方法です。"
+
+#: includes/class-enrolment.php:332
+msgid "That authentication method is not set up."
+msgstr "その認証方法は設定されていません。"
+
+#: includes/class-enrolment.php:349
+msgid "You cannot remove your last authentication method while two-factor authentication is required."
+msgstr "2要素認証が必須の間は、最後の認証方法を削除できません。"
+
+#: includes/class-enrolment.php:403
+msgid "That passkey is not registered on this account."
+msgstr "そのパスキーはこのアカウントに登録されていません。"
+
+#: includes/class-enrolment.php:545
+msgid "Backup codes are not available."
+msgstr "リカバリコードは利用できません。"
+
+#: includes/class-enrolment.php:565
+msgid "You can only confirm your own account."
+msgstr "確認できるのはご自身のアカウントのみです。"
+
+#: includes/class-enrolment.php:601
+msgid "You can only forget the devices trusted on your own account."
+msgstr "信頼済みデバイスを忘れる操作は、ご自身のアカウントに対してのみ行えます。"
+
+#: includes/class-enrolment.php:758
+msgid "Password"
+msgstr "パスワード"
+
+#: includes/class-enrolment.php:763
+msgid "Or a code from your authenticator app"
+msgstr "または認証アプリのコード"
+
+#: includes/class-enrolment.php:770
+msgid "Confirm"
+msgstr "確認"
+
+#: includes/class-frontend.php:106 includes/class-woocommerce.php:136
+msgid "Sign in to manage two-factor authentication."
+msgstr "2要素認証を管理するには、ログインしてください。"
+
+#. translators: %s: name of the other two-factor plugin
+#: includes/class-import-migration.php:72
+msgid "The %s plugin is active alongside Sigil. Import its users' two-factor methods into Sigil, then deactivate it so there is one place sign-ins are checked."
+msgstr "%s プラグインが Sigil と同時に有効になっています。このプラグインのユーザーの2要素認証方法を Sigil にインポートしてから無効化し、ログインの確認を1か所にまとめてください。"
+
+#. translators: %s: name of the other two-factor plugin
+#: includes/class-import-migration.php:75 templates/import.php:41
+msgid "Import from %s"
+msgstr "%s からインポート"
+
+#: includes/class-import-migration.php:103
+msgid "You do not have permission to import two-factor data."
+msgstr "2要素認証データをインポートする権限がありません。"
+
+#: includes/class-import-migration.php:110 includes/class-import-migration.php:148
+msgid "Unknown import source."
+msgstr "不明なインポート元です。"
+
+#: includes/class-import-migration.php:129 includes/class-import-migration.php:142 includes/class-wizard.php:413 includes/class-wizard.php:449
+msgid "You do not have permission to change these settings."
+msgstr "これらの設定を変更する権限がありません。"
+
+#: includes/class-import.php:330 includes/providers/class-passkey.php:54 includes/providers/class-passkey.php:209
+msgid "Passkey"
+msgstr "パスキー"
+
+#: includes/class-import.php:419
+msgid "Passkeys need PHP 8 with the OpenSSL and mbstring extensions, so they were not imported"
+msgstr "パスキーには OpenSSL と mbstring 拡張を有効にした PHP 8が必要なため、インポートされませんでした"
+
+#: includes/class-import.php:421
+msgid "A passkey is stored in a key format Sigil cannot check, so it was not imported"
+msgstr "パスキーが Sigil で検証できない鍵形式で保存されているため、インポートされませんでした"
+
+#: includes/class-import.php:423
+msgid "A passkey has a credential ID longer than Sigil can store, so it was not imported"
+msgstr "パスキーの認証情報 ID が Sigil で保存できる長さを超えているため、インポートされませんでした"
+
+#: includes/class-import.php:425
+msgid "A security key was registered through the old U2F API, which Sigil cannot verify, so it was not imported"
+msgstr "セキュリティキーが Sigil で検証できない旧 U2F API で登録されているため、インポートされませんでした"
+
+#: includes/class-import.php:427
+msgid "A passkey is already registered to a different account in Sigil, so it was not imported"
+msgstr "パスキーが Sigil 内の別のアカウントにすでに登録されているため、インポートされませんでした"
+
+#. translators: %s: relying party domain the passkeys were registered for
+#: includes/class-import.php:430
+msgid "Passkeys were registered for %s, a different domain from the one Sigil signs in on, so browsers would refuse them. They were not imported"
+msgstr "パスキーは、Sigil がログインに使用しているドメインとは異なる %s に対して登録されており、ブラウザに拒否されるため、インポートされませんでした"
+
+#. translators: %s: method name in the source plugin
+#: includes/class-import.php:433
+msgid "Method %s has no Sigil equivalent"
+msgstr "メソッド %s に対応する Sigil の機能はありません"
+
+#: includes/class-import.php:435
+msgid "Account has no valid email address, so email codes could not be set up"
+msgstr "アカウントに有効なメールアドレスがないため、メールコードを設定できませんでした"
+
+#: includes/class-import.php:437
+msgid "Authenticator secret could not be read, so it was not imported"
+msgstr "認証アプリのシークレットを読み取れなかったため、インポートされませんでした"
+
+#: includes/class-import.php:439
+msgid "Backup codes are in a format Sigil cannot check, so they were not imported"
+msgstr "リカバリコードが Sigil で検証できない形式のため、インポートされませんでした"
+
+#: includes/class-import.php:441
+msgid "Backup codes were switched on but none were left"
+msgstr "リカバリコードは有効になっていましたが、残りがありませんでした"
+
+#. translators: %s: Sigil method id
+#: includes/class-import.php:444
+msgid "Saving %s failed"
+msgstr "%s の保存に失敗しました"
+
+#: includes/class-import.php:446
+msgid "User not found"
+msgstr "ユーザーが見つかりません"
+
+#: includes/class-login-guard.php:217
+msgid "This account uses two-factor authentication. Sign in from the login page."
+msgstr "このアカウントでは2要素認証が使用されています。ログインページからログインしてください。"
+
+#. translators: %d: minutes
+#: includes/class-password-limit.php:399
+msgid "Too many failed sign-in attempts. Try again in about %d minute."
+msgid_plural "Too many failed sign-in attempts. Try again in about %d minutes."
+msgstr[0] "サインインの失敗が多すぎます。約%d分後にもう一度お試しください。"
+
+#: includes/class-passwordless.php:325
+msgid "That passkey could not be verified. Please try again."
+msgstr "そのパスキーを検証できませんでした。もう一度お試しください。"
+
+#: includes/class-passwordless.php:401
+msgid "or"
+msgstr "または"
+
+#: includes/class-passwordless.php:402
+msgid "Sign in with a passkey"
+msgstr "パスキーでログイン"
+
+#: includes/class-passwordless.php:419 includes/providers/class-passkey.php:705
+msgid "Follow the browser prompt to use your passkey…"
+msgstr "ブラウザーの指示に従ってパスキーを使用してください…"
+
+#: includes/class-passwordless.php:420 includes/providers/class-passkey.php:706
+msgid "Verifying…"
+msgstr "検証中…"
+
+#: includes/class-passwordless.php:421 includes/providers/class-passkey.php:707
+msgid "Something went wrong. Please try again."
+msgstr "問題が発生しました。もう一度お試しください。"
+
+#: includes/class-policy.php:145
+msgid "Requiring two-factor authentication"
+msgstr "2要素認証を必須にする"
+
+#: includes/class-policy.php:146
+msgid "Requiring it for all users"
+msgstr "すべてのユーザーに必須にする"
+
+#: includes/class-policy.php:147 templates/settings.php:176
+msgid "Passwordless sign-in"
+msgstr "パスワードレスログイン"
+
+#: includes/class-policy.php:148
+msgid "Password attempt limits"
+msgstr "パスワード試行の制限"
+
+#. translators: %s: role slug
+#: includes/class-policy.php:161
+msgid "Requiring it for the %s role"
+msgstr "%s ロールに必須にする"
+
+#. translators: %s: role slug
+#: includes/class-policy.php:168
+msgid "Blocking application passwords for the %s role"
+msgstr "%s ロールのアプリケーションパスワードをブロック"
+
+#: includes/class-policy.php:176
+msgid "The minimum capability rule"
+msgstr "最低限必要な権限のルール"
+
+#: includes/class-policy.php:181
+msgid "Accepting email codes without setup"
+msgstr "設定なしでメールコードを受け付ける"
+
+#: includes/class-policy.php:189
+msgid "How long a device stays trusted"
+msgstr "デバイスを信頼する期間"
+
+#: includes/class-policy.php:194
+msgid "Which roles can trust a device"
+msgstr "デバイスを信頼できるロール"
+
+#: includes/class-policy.php:266
+msgid "Nothing was saved. This would require two-factor authentication for your own account, and you have not set up a method yet, so you would be locked out. Set up a passkey or an authenticator app first, then try again."
+msgstr "何も保存されませんでした。この設定を適用すると自分のアカウントに2要素認証が必須になりますが、まだ認証方法を設定していないため、ログインできなくなります。先にパスキーまたは認証アプリを設定してから、もう一度お試しください。"
+
+#: includes/class-providers.php:161
+msgid "You can only prefer a method you have set up."
+msgstr "設定済みの認証方法のみをメイン認証方法にできます。"
+
+#: includes/class-recovery.php:49 includes/class-recovery.php:190
+msgid "You are not allowed to reset two-factor authentication for this user."
+msgstr "このユーザーの2要素認証をリセットする権限がありません。"
+
+#: includes/class-recovery.php:74 includes/class-recovery.php:184
+msgid "Invalid user."
+msgstr "無効なユーザーです。"
+
+#: includes/class-recovery.php:82 includes/class-rest.php:294 includes/providers/class-passkey.php:560
+msgid "User not found."
+msgstr "ユーザーが見つかりません。"
+
+#: includes/class-recovery.php:159
+msgid "Reset 2FA"
+msgstr "2要素認証をリセット"
+
+#: includes/class-recovery.php:177
+msgid "Reset two-factor authentication for this user? Their enrolled methods will be removed and their sessions will end."
+msgstr "このユーザーの2要素認証をリセットしますか ? 登録済みの認証方法は削除され、セッションは終了します。"
+
+#: includes/class-recovery.php:221
+msgid "Two-factor authentication was reset for that user."
+msgstr "そのユーザーの2要素認証をリセットしました。"
+
+#: includes/class-recovery.php:225
+msgid "Could not reset two-factor authentication for that user."
+msgstr "そのユーザーの2要素認証をリセットできませんでした。"
+
+#: includes/class-recovery.php:238
+msgid "a site administrator"
+msgstr "サイト管理者"
+
+#: includes/class-recovery.php:245
+msgid "a site administrator (via command line)"
+msgstr "サイト管理者 (コマンドライン経由)"
+
+#. translators: %s: site name
+#: includes/class-recovery.php:250
+msgid "Your two-factor authentication was reset on %s"
+msgstr "%s で2要素認証がリセットされました"
+
+#. translators: 1: site name, 2: actor description
+#: includes/class-recovery.php:256
+msgid ""
+"Your two-factor authentication methods on %1$s were reset by %2$s.\n"
+"\n"
+"You can sign in with your password alone until you set up two-factor authentication again.\n"
+"\n"
+"If you did not expect this change, contact a site administrator immediately."
+msgstr ""
+"%1$s での2要素認証の認証方法が %2$s によってリセットされました。\n"
+"\n"
+"2要素認証を再度設定するまで、パスワードのみでログインできます。\n"
+"\n"
+"心当たりがない場合は、すぐにサイト管理者に連絡してください。"
+
+#: includes/class-rest.php:424
+msgid "No role on this site has that capability, so the rule would cover nobody."
+msgstr "このサイトには、その権限を持つロールがないため、このルールは誰にも適用されません。"
+
+#: includes/class-rest.php:583
+msgid "Too many sign-in attempts from this address. Please wait a few minutes and try again."
+msgstr "このアドレスからのログイン試行が多すぎます。数分待ってからもう一度お試しください。"
+
+#: includes/class-rest.php:590
+msgid "Signing in with a passkey alone is not available on this site."
+msgstr "このサイトでは、パスキーのみでのログインは利用できません。"
+
+#: includes/class-review-prompt.php:137
+msgid "You just signed in with a passkey."
+msgstr "パスキーでログインしました。"
+
+#: includes/class-review-prompt.php:140
+msgid "You just signed in with your authenticator app."
+msgstr "認証アプリでログインしました。"
+
+#: includes/class-review-prompt.php:142
+msgid "You just signed in with an emailed code."
+msgstr "メールで送信されたコードでログインしました。"
+
+#: includes/class-review-prompt.php:154
+msgid "Sigil is protecting your login"
+msgstr "Sigil がログインを保護しています"
+
+#: includes/class-review-prompt.php:158
+msgid "If Sigil has made your logins safer, a short review on WordPress.org helps other site owners find it."
+msgstr "Sigil でログインの安全性が高まったと感じたら、WordPress.org に短いレビューを投稿していただけると、他のサイト運営者が見つけやすくなります。"
+
+#: includes/class-review-prompt.php:162
+msgid "Leave a review"
+msgstr "レビューを書く"
+
+#: includes/class-review-prompt.php:163
+msgid "Maybe later"
+msgstr "後で"
+
+#: includes/class-review-prompt.php:164
+msgid "Don't ask again"
+msgstr "今後は表示しない"
+
+#: includes/class-review-prompt.php:173 includes/class-users-column.php:132
+msgid "You do not have permission to do that."
+msgstr "この操作を行う権限がありません。"
+
+#: includes/class-review-prompt.php:180
+msgid "Unknown choice."
+msgstr "不明な選択肢です。"
+
+#: includes/class-settings.php:50 includes/class-settings.php:51 includes/class-settings.php:60 includes/class-settings.php:61 templates/settings.php:34
+msgid "Sigil"
+msgstr "Sigil"
+
+#: includes/class-settings.php:101
+msgid "You do not have permission to save these settings."
+msgstr "これらの設定を保存する権限がありません。"
+
+#: includes/class-step-up.php:428
+msgid "Confirm it is you before changing security settings."
+msgstr "セキュリティ設定を変更する前に、本人確認を行ってください。"
+
+#: includes/class-step-up.php:428
+msgid "Confirm it is you before changing your sign-in methods."
+msgstr "ログイン方法を変更する前に、本人確認を行ってください。"
+
+#: includes/class-step-up.php:442
+msgid "A passkey can sign you in on its own, so adding one needs your password or one of your current methods, even if you have only just signed in."
+msgstr "パスキーはそれだけでログインできるため、追加するにはパスワードまたは現在の認証方法での確認が必要です。ログインした直後でも同様です。"
+
+#: includes/class-step-up.php:514
+msgid "That did not confirm it is you. Please try again."
+msgstr "本人確認ができませんでした。もう一度お試しください。"
+
+#. translators: %d: number of days a device stays trusted
+#: includes/class-trusted-devices.php:239
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "このデバイスを%d日間信頼する"
+
+#: includes/class-two-factor-import.php:521
+msgid "Authenticator app was switched on but never set up in Two Factor"
+msgstr "認証アプリは有効になっていましたが、Two Factor では設定が完了していません"
+
+#: includes/class-two-factor-import.php:523
+msgid "WebAuthn was switched on but no security key or passkey was ever registered"
+msgstr "WebAuthn は有効になっていましたが、セキュリティキーもパスキーも登録されていません"
+
+#: includes/class-two-factor-import.php:525
+msgid "Two Factor data exists but no method was switched on, so nothing was imported"
+msgstr "Two Factor のデータはありますが、有効な認証方法がないため、何もインポートされませんでした"
+
+#: includes/class-users-column.php:35
+msgid "2FA"
+msgstr "2FA"
+
+#. translators: %s: time left, e.g. "12 minutes"
+#: includes/class-users-column.php:58
+msgid "Locked, %s left"
+msgstr "ロック中 (残り %s)"
+
+#: includes/class-users-column.php:79 includes/class-users-column.php:84
+msgid "Not set up"
+msgstr "未設定"
+
+#. translators: %s: local deadline date/time
+#: includes/class-users-column.php:95
+msgid "Not set up (due %s)"
+msgstr "未設定 (期限: %s)"
+
+#: includes/class-users-column.php:121
+msgid "Unlock sign-in"
+msgstr "ログインのロックを解除"
+
+#. translators: %s: username
+#: includes/class-users-column.php:151
+msgid "Sign-in reopened for %s."
+msgstr "%s のログインを再開しました。"
+
+#: includes/class-users-column.php:165
+msgid "2FA set up"
+msgstr "2FA 設定済み"
+
+#: includes/class-users-column.php:166
+msgid "2FA not set up"
+msgstr "2FA 未設定"
+
+#: includes/class-users-column.php:167
+msgid "2FA overdue"
+msgstr "2FA 設定の期限超過"
+
+#: includes/class-wizard.php:121 includes/class-wizard.php:215 templates/settings.php:72
+msgid "Set up two-factor authentication"
+msgstr "2要素認証を設定"
+
+#: includes/class-wizard.php:122
+msgid "Set up two-factor"
+msgstr "2要素認証を設定"
+
+#: includes/class-wizard.php:156
+msgid "Two-factor authentication is installed but not yet set up."
+msgstr "2要素認証はインストールされていますが、まだ設定されていません。"
+
+#: includes/class-wizard.php:157
+msgid "Walk me through it"
+msgstr "手順を案内してもらう"
+
+#: includes/class-wizard.php:220 includes/class-wizard.php:284
+msgid "Add a passkey"
+msgstr "パスキーを追加"
+
+#: includes/class-wizard.php:221 includes/class-wizard.php:326
+msgid "Save your backup codes"
+msgstr "リカバリコードを保存"
+
+#: includes/class-wizard.php:222
+msgid "Require it for roles"
+msgstr "ロールに対して必須にする"
+
+#: includes/class-wizard.php:260
+msgid "That did not work. Please try again."
+msgstr "うまくいきませんでした。もう一度お試しください。"
+
+#: includes/class-wizard.php:277
+msgid "Neither a passkey nor an authenticator app can be used on this account."
+msgstr "このアカウントではパスキーも認証アプリも使用できません。"
+
+#: includes/class-wizard.php:278
+msgid "See the other options"
+msgstr "ほかの方法を見る"
+
+#: includes/class-wizard.php:284
+msgid "Add an authenticator app"
+msgstr "認証アプリを追加"
+
+#: includes/class-wizard.php:285
+msgid "Set up a second factor for yourself before requiring it of anyone else. Turning on enforcement first is how an administrator becomes the first person locked out."
+msgstr "他のユーザーに2要素認証を必須にする前に、まずご自身の2要素認証を設定してください。先に強制を有効にすると、管理者が最初にログインできなくなる可能性があります。"
+
+#: includes/class-wizard.php:290 includes/class-wizard.php:301
+msgid "Use an authenticator app instead"
+msgstr "代わりに認証アプリを使用"
+
+#: includes/class-wizard.php:306
+msgid "Passkeys need PHP 8.0 or newer, so an authenticator app is the way in on this server."
+msgstr "パスキーには PHP 8.0以降が必要なため、このサーバーでは認証アプリを使用してください。"
+
+#: includes/class-wizard.php:312
+msgid "Enable authenticator app"
+msgstr "認証アプリを有効化"
+
+#: includes/class-wizard.php:316
+msgid "Use a passkey instead"
+msgstr "代わりにパスキーを使用"
+
+#: includes/class-wizard.php:340
+msgid "Confirm it is you before generating backup codes."
+msgstr "リカバリコードを生成する前に、ご本人であることを確認してください。"
+
+#: includes/class-wizard.php:343 includes/class-wizard.php:366
+msgid "I have saved them, continue"
+msgstr "保存しました。続行"
+
+#: includes/class-wizard.php:351 templates/enrol.php:202
+msgid "Generate backup codes"
+msgstr "リカバリコードを生成"
+
+#: includes/class-wizard.php:372
+msgid "Require it for roles (optional)"
+msgstr "ロールに対して必須にする (任意)"
+
+#: includes/class-wizard.php:373
+msgid "Pick the roles that must set up two-factor authentication. A grace period gives existing users time to set themselves up instead of meeting a wall at their next sign-in. You can change this later under Settings, Sigil."
+msgstr "2要素認証の設定を必須にするロールを選択します。猶予期間を設けると、既存のユーザーは次回ログイン時に突然ブロックされることなく、余裕をもって設定できます。この設定は後から「設定」の「Sigil」で変更できます。"
+
+#: includes/class-wizard.php:381 templates/settings.php:127
+msgid "All users"
+msgstr "すべてのユーザー"
+
+#: includes/class-wizard.php:382
+msgid "Includes roles added later, such as by WooCommerce or an SEO plugin. Application passwords are controlled separately, per role, under Settings."
+msgstr "WooCommerce や SEO プラグインなどによって後から追加されたロールも含まれます。アプリケーションパスワードは、「設定」でロールごとに別途管理されます。"
+
+#: includes/class-wizard.php:391 templates/settings.php:165
+msgid "Grace period (days)"
+msgstr "猶予期間 (日数)"
+
+#: includes/class-wizard.php:394
+msgid "Require two-factor for these roles"
+msgstr "これらのロールに2要素認証を必須にする"
+
+#: includes/class-wizard.php:395
+msgid "Skip, I will do this later"
+msgstr "スキップして後で設定する"
+
+#: includes/class-woocommerce.php:111
+msgid "Two-factor"
+msgstr "2要素認証"
+
+#: includes/class-wordfence-import.php:417
+msgid "<strong>Error:</strong> The username or password you entered is incorrect."
+msgstr "<strong>エラー:</strong> 入力したユーザー名またはパスワードが正しくありません。"
+
+#: includes/class-wordfence-import.php:423
+msgid "Wordfence two-factor is switched off for the site, so the authenticator it holds was not protecting the account and was not imported"
+msgstr "Wordfence の2要素認証がサイトで無効になっているため、そこに保存された認証アプリはアカウントを保護しておらず、インポートされませんでした"
+
+#: includes/class-wordfence-import.php:425
+msgid "Wordfence passkeys are switched off for the site, so they were not imported"
+msgstr "Wordfence のパスキーがサイトで無効になっているため、インポートされませんでした"
+
+#: includes/class-wp-2fa-import.php:527
+msgid "Authenticator app was chosen but no secret was ever saved in WP 2FA"
+msgstr "認証アプリが選択されていましたが、WP 2FA に秘密鍵が保存されていませんでした"
+
+#: includes/class-wp-2fa-import.php:529
+msgid "WP 2FA's encryption key is missing, so the authenticator secret could not be read"
+msgstr "WP 2FA の暗号化キーが見つからないため、認証アプリの秘密鍵を読み取れませんでした"
+
+#: includes/class-wp-2fa-import.php:531
+msgid "WP 2FA sent codes to a different address from the account email, so email codes were not set up"
+msgstr "WP 2FA がアカウントのメールアドレスとは別のアドレスにコードを送信していたため、メールコードは設定されませんでした"
+
+#: includes/class-wp-2fa-import.php:533
+msgid "Passkeys were chosen but none was ever registered"
+msgstr "パスキーが選択されていましたが、登録されたものはありませんでした"
+
+#: includes/class-wp-2fa-import.php:535
+msgid "WP 2FA data exists but no method was switched on, so nothing was imported"
+msgstr "WP 2FA のデータはありますが、有効な認証方法がなかったため、何もインポートされませんでした"
+
+#: includes/providers/class-backup-codes.php:28
+msgid "Backup codes"
+msgstr "リカバリコード"
+
+#: includes/providers/class-backup-codes.php:133
+msgid "Backup codes are already set. Generate new codes to replace them; the old ones will stop working."
+msgstr "リカバリコードはすでに設定されています。新しいコードを生成すると置き換えられ、古いコードは使用できなくなります。"
+
+#. translators: %d: number of unused backup codes remaining
+#: includes/providers/class-backup-codes.php:137
+msgid "%d backup code remaining."
+msgid_plural "%d backup codes remaining."
+msgstr[0] "リカバリコードが残り%d個です。"
+
+#: includes/providers/class-backup-codes.php:142
+msgid "You are running low on backup codes. Generate new ones now and keep them somewhere safe."
+msgstr "リカバリコードの残りが少なくなっています。今すぐ新しいコードを生成し、安全な場所に保管してください。"
+
+#: includes/providers/class-backup-codes.php:145
+msgid "Backup codes have not been generated yet."
+msgstr "リカバリコードはまだ生成されていません。"
+
+#: includes/providers/class-backup-codes.php:155
+msgid "Save these backup codes now. They will not be shown again."
+msgstr "このリカバリコードを今すぐ保存してください。再度表示されることはありません。"
+
+#: includes/providers/class-backup-codes.php:156
+msgid "Each code can be used once if you lose access to your other authentication methods."
+msgstr "他の認証方法にアクセスできなくなった場合に、各コードを1回ずつ使用できます。"
+
+#: includes/providers/class-backup-codes.php:166
+msgid "Download as text"
+msgstr "テキストとしてダウンロード"
+
+#: includes/providers/class-backup-codes.php:181
+msgid "Backup code"
+msgstr "リカバリコード"
+
+#: includes/providers/class-backup-codes.php:183
+msgid "Enter one of your backup codes."
+msgstr "リカバリコードを1つ入力してください。"
+
+#: includes/providers/class-email.php:26 includes/providers/class-email.php:89
+msgid "Email code"
+msgstr "メールコード"
+
+#: includes/providers/class-email.php:45
+msgid "We will send a six-digit code to your account email when you sign in."
+msgstr "ログイン時に、アカウントのメールアドレスに6桁のコードを送信します。"
+
+#. translators: %s: user email address
+#: includes/providers/class-email.php:50
+msgid "Codes go to: %s"
+msgstr "コードの送信先: %s"
+
+#: includes/providers/class-email.php:66
+msgid "Your account needs a valid email address to use email codes."
+msgstr "メールコードを使用するには、アカウントに有効なメールアドレスが必要です。"
+
+#: includes/providers/class-email.php:91
+msgid "Enter the six-digit code we sent to your email."
+msgstr "メールで送信された6桁のコードを入力してください。"
+
+#. translators: %s: site name
+#: includes/providers/class-email.php:171
+msgid "Your login code for %s"
+msgstr "%s のログインコード"
+
+#. translators: 1: site name, 2: six-digit code, 3: where the request came from
+#: includes/providers/class-email.php:186
+msgid ""
+"Someone is trying to sign in to %1$s.\n"
+"\n"
+"Your one-time code is: %2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"This code expires in ten minutes and can only be used once.\n"
+"\n"
+"Nobody from %1$s will ever ask you for this code. If you did not try to sign in, you can ignore this email, and consider changing your password: whoever asked for this code already has it."
+msgstr ""
+"%1$s へのログインが試行されています。\n"
+"\n"
+"ワンタイムコード: %2$s\n"
+"\n"
+"%3$s\n"
+"\n"
+"このコードの有効期限は10分で、1回のみ使用できます。\n"
+"\n"
+"%1$s の担当者がこのコードをお尋ねすることはありません。ログインを試みた覚えがない場合は、このメールを無視してください。また、このコードを要求した相手はすでにコードを知っているため、パスワードの変更をおすすめします。"
+
+#: includes/providers/class-passkey.php:82 includes/providers/class-passkey.php:137 includes/providers/class-passkey.php:240 includes/providers/class-passkey.php:551
+msgid "Passkeys are not available in this environment."
+msgstr "この環境ではパスキーを利用できません。"
+
+#: includes/providers/class-passkey.php:90
+msgid "Register a passkey for this account. You will be prompted by your browser or device."
+msgstr "このアカウントにパスキーを登録します。ブラウザーまたはデバイスから確認が表示されます。"
+
+#: includes/providers/class-passkey.php:91
+msgid "Device label"
+msgstr "デバイス名"
+
+#: includes/providers/class-passkey.php:93
+msgid "Register passkey"
+msgstr "パスキーを登録"
+
+#: includes/providers/class-passkey.php:120
+msgid "These passkeys may only work after your password. Register one again on the same device to sign in with the passkey alone."
+msgstr "これらのパスキーは、パスワードの入力後にのみ使用できる場合があります。パスキーだけでログインするには、同じデバイスでもう一度登録してください。"
+
+#: includes/providers/class-passkey.php:124
+msgid "Register again"
+msgstr "もう一度登録"
+
+#: includes/providers/class-passkey.php:141 includes/providers/class-passkey.php:547 includes/providers/class-passkey.php:607
+msgid "You are not allowed to enrol a passkey for this user."
+msgstr "このユーザーにパスキーを登録する権限がありません。"
+
+#: includes/providers/class-passkey.php:163 includes/providers/class-passkey.php:201
+msgid "Invalid passkey registration data."
+msgstr "パスキーの登録データが無効です。"
+
+#: includes/providers/class-passkey.php:168
+msgid "Registration challenge expired. Please try again."
+msgstr "登録チャレンジの有効期限が切れました。もう一度お試しください。"
+
+#: includes/providers/class-passkey.php:193
+msgid "Passkey registration failed verification."
+msgstr "パスキーの登録の検証に失敗しました。"
+
+#: includes/providers/class-passkey.php:205
+msgid "This passkey is already registered."
+msgstr "このパスキーはすでに登録されています。"
+
+#: includes/providers/class-passkey.php:220
+msgid "Could not store the passkey."
+msgstr "パスキーを保存できませんでした。"
+
+#: includes/providers/class-passkey.php:249
+msgid "No passkeys are registered for this account."
+msgstr "このアカウントにはパスキーが登録されていません。"
+
+#: includes/providers/class-passkey.php:256
+msgid "Use your passkey to continue."
+msgstr "パスキーを使用して続行してください。"
+
+#: includes/providers/class-passkey.php:257
+msgid "Use passkey"
+msgstr "パスキーを使用"
+
+#: includes/providers/class-passkey.php:594
+msgid "Could not start passkey registration."
+msgstr "パスキーの登録を開始できませんでした。"
+
+#: includes/providers/class-passkey.php:634 includes/providers/class-passkey.php:704
+msgid "Passkey registered."
+msgstr "パスキーを登録しました。"
+
+#: includes/providers/class-passkey.php:702
+msgid "Passkeys are not supported in this browser or context. Use HTTPS and a modern browser."
+msgstr "このブラウザーまたは環境ではパスキーがサポートされていません。HTTPS と最新のブラウザーを使用してください。"
+
+#: includes/providers/class-passkey.php:703
+msgid "Follow the browser prompt to register your passkey…"
+msgstr "ブラウザーの指示に従って、パスキーを登録してください…"
+
+#: includes/providers/class-totp.php:35
+msgid "Authenticator app"
+msgstr "認証アプリ"
+
+#: includes/providers/class-totp.php:68
+msgid "Secret key"
+msgstr "秘密鍵"
+
+#: includes/providers/class-totp.php:70
+msgid "Provisioning URI"
+msgstr "プロビジョニング URI"
+
+#: includes/providers/class-totp.php:74
+msgid "Verification code"
+msgstr "認証コード"
+
+#: includes/providers/class-totp.php:93
+msgid "Invalid authenticator secret."
+msgstr "認証アプリの秘密鍵が無効です。"
+
+#: includes/providers/class-totp.php:100 includes/providers/class-totp.php:137
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "認証アプリに表示される6桁のコードを入力してください。"
+
+#: includes/providers/class-totp.php:107
+msgid "That code did not match. Check the time on your device and try again."
+msgstr "コードが一致しませんでした。端末の時刻を確認して、もう一度お試しください。"
+
+#: includes/providers/class-totp.php:115
+msgid "Could not store the authenticator secret."
+msgstr "認証アプリの秘密鍵を保存できませんでした。"
+
+#: includes/providers/class-totp.php:135
+msgid "Authenticator code"
+msgstr "認証アプリのコード"
+
+#. translators: %s: username
+#: templates/challenge.php:39 templates/challenge.php:81
+msgid "Signing in as %s."
+msgstr "%s としてログインしています。"
+
+#: templates/challenge.php:40 templates/challenge.php:114
+msgid "Verify"
+msgstr "検証"
+
+#: templates/challenge.php:41 templates/challenge.php:130 templates/challenge.php:134
+msgid "Verify another way:"
+msgstr "別の方法で検証:"
+
+#: templates/challenge.php:42 templates/challenge.php:144
+msgid "Cancel and go back to login"
+msgstr "キャンセルしてログインに戻る"
+
+#: templates/challenge.php:125
+msgid "Send a new code"
+msgstr "新しいコードを送信"
+
+#: templates/enrol.php:47
+msgid "Add a second step to your sign-in. Passkeys are the simplest option when your device supports them; an authenticator app works everywhere."
+msgstr "ログインに2段階目の認証を追加します。パスキーは、端末が対応している場合に最も手軽な方法です。認証アプリはどの環境でも利用できます。"
+
+#: templates/enrol.php:56
+msgid "Method saved. Save your backup codes below, they will not be shown again."
+msgstr "認証方法を保存しました。リカバリコードを以下に保存してください。再表示されることはありません。"
+
+#: templates/enrol.php:59
+msgid "Authentication method saved."
+msgstr "認証方法を保存しました。"
+
+#: templates/enrol.php:62
+msgid "Authentication method removed."
+msgstr "認証方法を削除しました。"
+
+#: templates/enrol.php:65
+msgid "Passkey removed. Delete it from your password manager too, or your browser will keep offering it."
+msgstr "パスキーを削除しました。パスワードマネージャーからも削除してください。削除しないと、ブラウザーに引き続き表示されます。"
+
+#: templates/enrol.php:68
+msgid "You will be asked for this method first from now on."
+msgstr "今後は、この認証方法が最初に求められます。"
+
+#: templates/enrol.php:71
+msgid "Confirmed. You can change your sign-in methods for the next few minutes."
+msgstr "確認しました。今後数分間は、ログイン方法を変更できます。"
+
+#: templates/enrol.php:74
+msgid "Every trusted device has been forgotten. Each one will be asked for a second factor at its next sign-in."
+msgstr "信頼済みのデバイスをすべて削除しました。各デバイスは、次回のログイン時に第2要素の入力が求められます。"
+
+#: templates/enrol.php:77
+msgid "Saved."
+msgstr "保存しました。"
+
+#: templates/enrol.php:87
+msgid "Could not update two-factor authentication."
+msgstr "2要素認証を更新できませんでした。"
+
+#: templates/enrol.php:110
+msgid "Active methods:"
+msgstr "有効な認証方法:"
+
+#: templates/enrol.php:116
+msgid "No authentication methods are set up yet."
+msgstr "認証方法がまだ設定されていません。"
+
+#: templates/enrol.php:120
+msgid "Authentication methods"
+msgstr "認証方法"
+
+#: templates/enrol.php:140
+msgid "On"
+msgstr "オン"
+
+#: templates/enrol.php:160
+msgid "Confirm it is you"
+msgstr "本人確認"
+
+#: templates/enrol.php:162
+msgid "Before adding, replacing or removing a sign-in method, confirm it is you with your password or one of your current methods. Signing in again works too."
+msgstr "ログイン方法の追加、置き換え、削除を行う前に、パスワードまたは現在の認証方法で本人確認を行ってください。再度ログインしても確認できます。"
+
+#: templates/enrol.php:191
+msgid "Generating new codes invalidates any codes you still have written down."
+msgstr "新しいコードを生成すると、メモしてある既存のコードはすべて無効になります。"
+
+#: templates/enrol.php:210
+msgid "This method is set up on your account."
+msgstr "この認証方法はアカウントに設定済みです。"
+
+#: templates/enrol.php:218
+msgid "This is the method you are asked for first."
+msgstr "この認証方法が最初に求められます。"
+
+#: templates/enrol.php:225
+msgid "Ask for this one first"
+msgstr "この方法を最初に使う"
+
+#: templates/enrol.php:236
+msgid "Remove all passkeys"
+msgstr "すべてのパスキーを削除"
+
+#: templates/enrol.php:236
+msgid "Remove this method"
+msgstr "この認証方法を削除"
+
+#: templates/enrol.php:241
+msgid "You can register another passkey below."
+msgstr "下から別のパスキーを登録できます。"
+
+#. translators: %s: method label
+#: templates/enrol.php:264
+msgid "Enable %s"
+msgstr "%s を有効化"
+
+#. translators: %d: number of trusted devices
+#: templates/enrol.php:289
+msgid "%d device skips the second step when you sign in."
+msgid_plural "%d devices skip the second step when you sign in."
+msgstr[0] "%d台のデバイスは、ログイン時に2段階目の認証をスキップします。"
+
+#: templates/enrol.php:295
+msgid "Forget trusted devices"
+msgstr "信頼済みデバイスを削除"
+
+#: templates/import.php:33
+msgid "Copies each user's email codes, authenticator app, backup codes and WebAuthn passkeys from the Two Factor plugin into Sigil."
+msgstr "Two Factor プラグインのメール認証コード、認証アプリ、リカバリコード、WebAuthn パスキーを、各ユーザーぶん Sigil にコピーします。"
+
+#: templates/import.php:34
+msgid "Copies each user's authenticator app, email codes, passkeys and backup codes from WP 2FA into Sigil."
+msgstr "WP 2FA の認証アプリ、メール認証コード、パスキー、リカバリコードを、各ユーザーぶん Sigil にコピーします。"
+
+#: templates/import.php:35
+msgid "Copies each user's authenticator app, recovery codes and passkeys from Wordfence Login Security into Sigil."
+msgstr "Wordfence Login Security の認証アプリ、リカバリコード、パスキーを、各ユーザーぶん Sigil にコピーします。"
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:48
+msgid "%s's own data is left untouched. Users with a method that cannot be carried over are listed below, and it keeps protecting them while it is active. Running it again skips anything already in Sigil."
+msgstr "%s のデータは変更されません。引き継げない認証方法を使っているユーザーは下に一覧表示され、その認証方法は有効な間、引き続きそのユーザーを保護します。再度実行しても、すでに Sigil にあるものはスキップされます。"
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:54
+msgid "Once the import looks right, deactivate %s. Until then Sigil asks the users it covers and it asks everyone else, so nobody is asked twice."
+msgstr "インポート結果に問題がなければ、%s を無効化してください。それまでは、Sigil は対象のユーザーに確認を行い、それ以外のユーザーにもすべて確認を行うため、誰にも二重に確認が表示されることはありません。"
+
+#: templates/import.php:61
+msgid "Preview: nothing was changed."
+msgstr "プレビュー: 変更は行われていません。"
+
+#: templates/import.php:61
+msgid "Import finished."
+msgstr "インポートが完了しました。"
+
+#. translators: %d: number of users
+#: templates/import.php:67
+msgid "Users with data to look at: %d"
+msgstr "データのあるユーザー: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:69
+msgid "Not using it (skipped): %d"
+msgstr "未使用のためスキップ: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:71
+msgid "Email codes set up: %d"
+msgstr "設定済みのメールコード: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:73
+msgid "Authenticator apps imported: %d"
+msgstr "インポートした認証アプリ: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:75
+msgid "Users with passkeys imported: %d"
+msgstr "インポートしたパスキーを持つユーザー: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:77
+msgid "Backup code sets imported: %d"
+msgstr "インポートしたリカバリコードのセット: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:79
+msgid "Users with a method already in Sigil: %d"
+msgstr "Sigil にすでに認証方法があるユーザー: %d"
+
+#. translators: %d: number of users
+#: templates/import.php:81
+msgid "Need attention, still protected by the other plugin: %d"
+msgstr "要対応、他のプラグインで引き続き保護されているユーザー: %d"
+
+#: templates/import.php:94
+msgid "User"
+msgstr "ユーザー"
+
+#: templates/import.php:96
+msgid "Needs attention"
+msgstr "要対応"
+
+#. translators: %s: name of the other two-factor plugin
+#: templates/import.php:109
+msgid "Ask this user to set up a method in Sigil before %s is deactivated"
+msgstr "%s を無効化する前に、このユーザーに Sigil で認証方法を設定するよう依頼してください"
+
+#: templates/import.php:128
+msgid "Preview import"
+msgstr "インポートをプレビュー"
+
+#: templates/import.php:129
+msgid "Import now"
+msgstr "今すぐインポート"
+
+#: templates/import.php:133
+msgid "WP 2FA policy"
+msgstr "WP 2FA のポリシー"
+
+#. translators: 1: comma-separated role names, 2: number of days
+#: templates/import.php:140
+msgid "WP 2FA requires two-factor for these roles: %1$s, with %2$d days to set it up. Applying it switches Sigil's requirement on for the same roles. Nothing changes until you choose to."
+msgstr "WP 2FA では、次のロールに2要素認証が必須です: %1$s (設定期間は%2$d日)。適用すると、Sigil でも同じロールの必須設定が有効になります。操作するまで何も変更されません。"
+
+#: templates/import.php:150
+msgid "Apply WP 2FA policy to Sigil"
+msgstr "WP 2FA のポリシーを Sigil に適用"
+
+#: templates/import.php:153
+msgid "WP 2FA does not require two-factor for any role, so there is no policy to bring across."
+msgstr "WP 2FA ではどのロールにも2要素認証が必須ではないため、引き継ぐポリシーはありません。"
+
+#: templates/import.php:156
+msgid "WP 2FA also enforces or exempts individual users, or only super administrators. Sigil's policy works by role, so those settings are not brought across; set them up again in Sigil if you still need them."
+msgstr "WP 2FA では、個別のユーザーや、スーパー管理者のみを対象に2要素認証を必須にしたり除外したりすることもできます。Sigil のポリシーはロール単位で動作するため、これらの設定は引き継がれません。必要な場合は Sigil で設定し直してください。"
+
+#: templates/passkey-list.php:21
+msgid "Registered passkeys"
+msgstr "登録済みのパスキー"
+
+#: templates/passkey-list.php:27
+msgid "never used"
+msgstr "未使用"
+
+#. translators: %s: date
+#: templates/passkey-list.php:30
+msgid "last used %s"
+msgstr "最終使用: %s"
+
+#. translators: 1: date added, 2: "last used <date>" or "never used"
+#: templates/passkey-list.php:41
+msgid "Added %1$s, %2$s"
+msgstr "%1$s、%2$s に追加"
+
+#. translators: %s: passkey label
+#: templates/passkey-list.php:56
+msgid "Remove %s"
+msgstr "%s を削除"
+
+#: templates/passkey-list.php:59
+msgid "Remove"
+msgstr "削除"
+
+#: templates/settings.php:37
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: templates/settings.php:41
+msgid "Confirmed. Save the settings again to apply your changes."
+msgstr "確認しました。変更を反映するには、もう一度設定を保存してください。"
+
+#: templates/settings.php:50
+msgid "Nothing was saved. Loosening these settings needs a quick confirmation that it is you."
+msgstr "何も保存されませんでした。これらの設定を緩めるには、ご本人であることの簡単な確認が必要です。"
+
+#. translators: %s: the capability that was typed
+#: templates/settings.php:61
+msgid "Nothing was saved. \"%s\" is not a capability any role on this site has, so it would cover nobody."
+msgstr "何も保存されませんでした。\"%s\" は、このサイトのどのロールにも付与されていない権限のため、対象となるユーザーがいません。"
+
+#: templates/settings.php:80
+msgid "This policy applies to every site on the network. Accounts are network-wide, so a passkey or authenticator enrolled on one site works on all of them, and only Network Admins can reset another account."
+msgstr "このポリシーはネットワーク上のすべてのサイトに適用されます。アカウントはネットワーク共通のため、1つのサイトで登録したパスキーや認証アプリはすべてのサイトで使用でき、別のアカウントをリセットできるのはネットワーク管理者のみです。"
+
+#: templates/settings.php:91
+msgid "What 2FA protects"
+msgstr "2FA で保護される対象"
+
+#: templates/settings.php:95
+msgid "Sigil protects interactive logins (the normal WordPress login form and the challenge that follows). It does not apply to application passwords. REST API and XML-RPC requests authenticated with an application password bypass two-factor authentication entirely. If a role should not use that hole, disable application passwords for that role below."
+msgstr "Sigil は対話式のログイン (通常の WordPress ログインフォームと、それに続く認証画面) を保護します。アプリケーションパスワードには適用されません。アプリケーションパスワードで認証された REST API および XML-RPC リクエストは、2要素認証を完全にバイパスします。この抜け道をロールに使わせたくない場合は、下の設定でそのロールのアプリケーションパスワードを無効にしてください。"
+
+#: templates/settings.php:109
+msgid "Enforcement"
+msgstr "適用設定"
+
+#: templates/settings.php:113
+msgid "Require two-factor authentication for selected roles"
+msgstr "選択したロールに2要素認証を必須にする"
+
+#: templates/settings.php:119
+msgid "Roles that must enrol"
+msgstr "登録が必須のロール"
+
+#: templates/settings.php:122 templates/settings.php:205
+msgid "No roles found."
+msgstr "ロールが見つかりません。"
+
+#: templates/settings.php:129
+msgid "Includes roles added later, such as by WooCommerce or an SEO plugin. Application passwords are controlled separately, per role, under Disable application passwords."
+msgstr "WooCommerce や SEO プラグインなどによって後から追加されたロールも含まれます。アプリケーションパスワードは、「アプリケーションパスワードを無効化」でロールごとに個別に管理します。"
+
+#: templates/settings.php:148
+msgid "Minimum capability"
+msgstr "最低限必要な権限"
+
+#: templates/settings.php:158
+msgid "Optional. Any user with this capability is covered regardless of role. Roles and capability are combined with OR."
+msgstr "任意。この権限を持つユーザーは、ロールに関係なく対象になります。ロールと権限は OR 条件で組み合わされます。"
+
+#: templates/settings.php:170
+msgid "Days after first coverage before enrolment is forced. Zero means enrol on next login."
+msgstr "最初に対象となってから、登録を強制するまでの日数。0の場合は、次回のログイン時に登録を求めます。"
+
+#: templates/settings.php:180
+msgid "Let anyone with a passkey sign in with it alone, without a password"
+msgstr "パスキーを持つユーザーが、パスワードなしでパスキーのみでログインできるようにする"
+
+#: templates/settings.php:183
+msgid "The passkey must verify the person with a PIN or biometric, so it counts as two-factor authentication on its own. Needs PHP 8.0 or later."
+msgstr "パスキーは PIN または生体認証で本人確認を行う必要があるため、それだけで2要素認証として扱われます。PHP 8.0以降が必要です。"
+
+#: templates/settings.php:189
+msgid "Limit password attempts"
+msgstr "パスワード試行を制限"
+
+#: templates/settings.php:193
+msgid "Pause password sign-in for an account or address after repeated wrong passwords"
+msgstr "パスワードを繰り返し間違えたアカウントまたはアドレスに対して、パスワードによるログインを一時停止する"
+
+#: templates/settings.php:202
+msgid "Disable application passwords"
+msgstr "アプリケーションパスワードを無効化"
+
+#: templates/settings.php:221
+msgid "Blocks creating and using application passwords for the selected roles. Use this when interactive 2FA alone is not enough for that role."
+msgstr "選択したロールでのアプリケーションパスワードの作成と使用をブロックします。そのロールには対話式の2要素認証だけでは不十分な場合に使用してください。"
+
+#: templates/settings.php:228
+msgid "Remember this device"
+msgstr "このデバイスを記憶"
+
+#: templates/settings.php:232
+msgid "Let people skip the second step on a device they trust"
+msgstr "信頼できるデバイスでは2段階目の認証を省略できるようにする"
+
+#: templates/settings.php:235
+msgid "Trusted for"
+msgstr "信頼する期間"
+
+#: templates/settings.php:237
+msgid "days"
+msgstr "日"
+
+#: templates/settings.php:241
+msgid "Roles that may trust a device"
+msgstr "デバイスを信頼できるロール"
+
+#: templates/settings.php:242
+msgid "Roles that may trust a device. Leave all unticked to allow every role."
+msgstr "デバイスを信頼できるロールです。すべてオフの場合は、すべてのロールが対象になります。"
+
+#: templates/settings.php:257
+msgid "Trust ends when someone changes their password or their methods."
+msgstr "パスワードまたは認証方法を変更すると、信頼は解除されます。"
+
+#. translators: %d: number of accounts that currently have trusted devices
+#: templates/settings.php:266
+msgid "Forget the trusted devices of every user (%d account has some)"
+msgid_plural "Forget the trusted devices of every user (%d accounts have some)"
+msgstr[0] "すべてのユーザーの信頼済みデバイスを解除 (%d件のアカウントが該当)"
+
+#: templates/settings.php:277
+msgid "Accounts with nothing set up"
+msgstr "未設定のアカウント"
+
+#: templates/settings.php:281
+msgid "Use email codes for accounts with nothing set up"
+msgstr "未設定のアカウントにメールコードを使用"
+
+#: templates/settings.php:284
+msgid "Counts an account's own email address as a second factor, so a required policy never meets a wall. It is the weakest method and sorts last: anyone with a passkey or an authenticator is still challenged with that."
+msgstr "アカウント自身のメールアドレスを第2要素として扱うため、必須ポリシーを設定していてもログインできなくなることがありません。最も強度の低い方法で、優先順位も最後になります。パスキーや認証アプリを設定しているユーザーには、引き続きそちらで認証を求めます。"
+
+#: templates/settings.php:291
+msgid "Authenticator secrets are encrypted with a key derived from your WordPress salts. Define SIGIL_KEY in wp-config.php to keep them readable when the salts are rotated."
+msgstr "認証アプリのシークレットは、WordPress の salt から生成した鍵で暗号化されます。salt を変更した後も読み取れるようにするには、wp-config.php に SIGIL_KEY を定義してください。"
+
+#: templates/settings.php:294
+msgid "Save settings"
+msgstr "設定を保存"
+
+#. Author of the plugin
+#: sigil-2fa.php:8
+msgid "RebelCode"
+msgstr "RebelCode"
+
+#. Author URI of the plugin
+#: sigil-2fa.php:9
+msgid "https://rebelcode.com"
+msgstr "https://rebelcode.com"
+
+#: includes/class-policy.php:172
+msgid "How many wrong passwords are allowed"
+msgstr "許可するパスワードの誤入力回数"
+
+#: includes/class-policy.php:175
+msgid "How long a sign-in pause lasts"
+msgstr "ログイン停止の長さ"
+
+#: templates/settings.php:199
+msgid "Pause an account after"
+msgstr "アカウントを一時停止する誤入力回数"
+
+#: templates/settings.php:201
+msgid "wrong passwords"
+msgstr "回"
+
+#: templates/settings.php:204
+msgid "First pause lasts"
+msgstr "最初の停止時間"
+
+#: templates/settings.php:206 templates/settings.php:211
+msgid "minutes"
+msgstr "分"
+
+#: templates/settings.php:209
+msgid "Longest pause"
+msgstr "最長の停止時間"
+
+#: templates/settings.php:214
+msgid "Pause an IP address after"
+msgstr "IPアドレスを一時停止する誤入力回数"
+
+#: templates/settings.php:216
+msgid "wrong passwords, across all accounts"
+msgstr "回（全アカウントの合計）"
+
+#: templates/settings.php:220
+msgid "Each pause on the same day lasts twice as long as the one before, up to the longest pause. Offices, schools and mobile networks put many people behind one IP address, so keep the address limit well above the account limit. Signing in with a passkey still works during a pause. Turn this off if another plugin or your host already limits login attempts."
+msgstr "同じ日に停止が繰り返されるたびに停止時間は前回の2倍になり、最長の停止時間で頭打ちになります。オフィス、学校、モバイル回線では多くの人が1つのIPアドレスを共有するため、アドレスの上限はアカウントの上限より十分大きく設定してください。停止中もパスキーでのログインは利用できます。他のプラグインやホスティング側ですでにログイン試行を制限している場合は、この設定をオフにしてください。"
+
+#. translators: %s: filter name
+#: templates/settings.php:226
+#, php-format
+msgid "Code on this site changes these numbers through the %s filter, which takes priority over what is saved here."
+msgstr "このサイトのコードが %s フィルターでこれらの値を変更しており、ここで保存した値より優先されます。"

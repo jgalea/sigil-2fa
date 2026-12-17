@@ -30,13 +30,10 @@ rsync -a \
     --exclude='/languages/' \
     "$ROOT/" "$DIST/sigil-2fa/"
 
-# Translations are not shipped. Plugins hosted on wordpress.org receive their
-# .po/.mo/.l10n.php files from translate.wordpress.org, so bundling compiled
-# catalogues here would shadow the community ones. The .pot is kept as the
-# template translators work from; everything else in languages/ stays in the
-# repo for the GlotPress import and never enters the zip.
+# The template and every bundled catalogue (.po, .mo, .l10n.php) ship in the zip.
 mkdir -p "$DIST/sigil-2fa/languages"
-cp "$ROOT/languages/sigil-2fa.pot" "$DIST/sigil-2fa/languages/"
+cp "$ROOT"/languages/sigil-2fa.pot "$DIST/sigil-2fa/languages/"
+cp "$ROOT"/languages/sigil-2fa-*.po "$ROOT"/languages/sigil-2fa-*.mo "$ROOT"/languages/sigil-2fa-*.l10n.php "$DIST/sigil-2fa/languages/"
 
 # The exclusions above are anchored with a leading slash so they only match at
 # the plugin root. Unanchored, 'vendor/' would also drop assets/js/vendor/.
@@ -95,6 +92,10 @@ REQUIRED=(
   "templates/settings.php"
   "vendor/lbuchs/webauthn/WebAuthn.php"
   "languages/sigil-2fa.pot"
+  "languages/sigil-2fa-de_DE.mo"
+  "languages/sigil-2fa-de_DE.l10n.php"
+  "languages/sigil-2fa-ja.mo"
+  "languages/sigil-2fa-ja.l10n.php"
 )
 for file in "${REQUIRED[@]}"; do
   if [ ! -f "$DIST/sigil-2fa/$file" ]; then

@@ -68,6 +68,77 @@ class Test_Settings_Options extends WP_UnitTestCase {
 		$this->assertFalse( \Sigil\Trusted_Devices::instance()->is_trusted( $admin, $token ) );
 	}
 
+	public function test_the_settings_screen_saves_the_password_limits_in_minutes(): void {
+		wp_set_current_user( $this->admin() );
+
+		$this->submit(
+			array(
+				'sigil_policy' => array(
+					'limit_passwords' => '1',
+					'passwordless'    => '1',
+					'password_limits' => array(
+						'attempts'            => '3',
+						'ip_attempts'         => '20',
+						'window_minutes'      => '30',
+						'max_lockout_minutes' => '240',
+					),
+				),
+			)
+		);
+
+		$this->assertSame(
+			array(
+				'attempts'    => 3,
+				'ip_attempts' => 20,
+				'window'      => 30 * MINUTE_IN_SECONDS,
+				'max_lockout' => 240 * MINUTE_IN_SECONDS,
+			),
+			\Sigil\Policy::get()['password_limits']
+		);
+	}
+
+	public function test_a_blank_limit_keeps_what_was_saved(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 4 ) ) );
+		wp_set_current_user( $this->admin() );
+
+		$this->submit(
+			array(
+				'sigil_policy' => array(
+					'limit_passwords' => '1',
+					'passwordless'    => '1',
+					'password_limits' => array(
+						'attempts'       => '',
+						'window_minutes' => '20',
+					),
+				),
+			)
+		);
+
+		$this->assertSame( 4, \Sigil\Policy::get()['password_limits']['attempts'] );
+		$this->assertSame( 20 * MINUTE_IN_SECONDS, \Sigil\Policy::get()['password_limits']['window'] );
+	}
+
+	public function test_the_settings_screen_shows_the_saved_limits(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 6, 'window' => 45 * MINUTE_IN_SECONDS ) ) );
+		wp_set_current_user( $this->admin() );
+
+		ob_start();
+		\Sigil\Settings::instance()->render_page();
+		$html = (string) ob_get_clean();
+
+		$this->assertMatchesRegularExpression( '/name="sigil_policy\[password_limits\]\[attempts\]" value="6"/', $html );
+		$this->assertMatchesRegularExpression( '/name="sigil_policy\[password_limits\]\[window_minutes\]" value="45"/', $html );
+		$this->assertStringNotContainsString( 'sigil_password_limits filter', $html, 'no filter, no note' );
+
+		add_filter( 'sigil_password_limits', '__return_empty_array' );
+		ob_start();
+		\Sigil\Settings::instance()->render_page();
+		$html = (string) ob_get_clean();
+		remove_all_filters( 'sigil_password_limits' );
+
+		$this->assertStringContainsString( 'sigil_password_limits filter', $html );
+	}
+
 	public function test_a_capability_typo_is_refused_instead_of_saved(): void {
 		wp_set_current_user( $this->admin() );
 

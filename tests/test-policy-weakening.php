@@ -182,6 +182,32 @@ class Test_Policy_Weakening extends WP_UnitTestCase {
 		$this->assertSame( array(), \Sigil\Policy::weakened_by( array( 'min_capability' => 'read' ) ), 'more roles are covered' );
 	}
 
+	public function test_allowing_more_wrong_passwords_or_shorter_pauses_counts_as_loosening(): void {
+		\Sigil\Policy::update( array( 'password_limits' => array( 'attempts' => 5, 'ip_attempts' => 50, 'window' => 900, 'max_lockout' => 3600 ) ) );
+
+		$this->assertSame( array( 'How many wrong passwords are allowed' ), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'attempts' => 6 ) ) ) );
+		$this->assertSame( array( 'How many wrong passwords are allowed' ), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'ip_attempts' => 100 ) ) ) );
+		$this->assertSame( array( 'How long a sign-in pause lasts' ), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'window' => 600 ) ) ) );
+		$this->assertSame( array( 'How long a sign-in pause lasts' ), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'max_lockout' => 1800 ) ) ) );
+		$this->assertSame( array(), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'attempts' => 3, 'window' => 1800, 'max_lockout' => 7200 ) ) ), 'stricter numbers' );
+	}
+
+	public function test_changing_the_numbers_while_limiting_is_off_is_not_loosening(): void {
+		\Sigil\Policy::update( array( 'limit_passwords' => false ) );
+
+		$this->assertSame( array(), \Sigil\Policy::weakened_by( array( 'password_limits' => array( 'attempts' => 50 ) ) ) );
+	}
+
+	public function test_raising_the_attempt_limit_from_a_stale_session_is_held(): void {
+		$admin = $this->admin_with_totp();
+		$this->sign_in( $admin, HOUR_IN_SECONDS );
+
+		$where = $this->save_settings( array( 'enabled' => '1', 'passwordless' => '1', 'limit_passwords' => '1', 'password_limits' => array( 'attempts' => '20' ) ) );
+
+		$this->assertStringContainsString( 'stepup=1', $where );
+		$this->assertSame( 5, \Sigil\Policy::get()['password_limits']['attempts'], 'nothing was saved' );
+	}
+
 	public function test_tightening_the_switches_beside_the_policy_needs_no_confirmation(): void {
 		\Sigil\Policy::update( array( 'trusted_enabled' => true, 'trusted_days' => 30, 'trusted_roles' => array(), 'zero_setup' => true ) );
 		$admin = $this->admin_with_totp();

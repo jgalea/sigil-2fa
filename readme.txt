@@ -1,10 +1,10 @@
 === Sigil – Passkeys and Two-Factor Authentication ===
-Contributors: jeangalea
+Contributors: rebelcode, jeangalea
 Tags: two-factor, 2fa, passkeys, authentication, security
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.7
+Stable tag: 0.5.8
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -69,6 +69,18 @@ Several ways back in if a second factor is lost:
 
 Two-factor authentication doesn't apply to application passwords, which authenticate REST API and XML-RPC requests. The settings screen explains this, and application passwords can be disabled per role. The account password itself is refused on XML-RPC and REST for anyone with a second factor, because those requests never reach the second step.
 
+= Sigil Pro =
+
+Sigil Pro is a separate add-on that works alongside this plugin and adds:
+
+* Settings export and import. Export your policy as a file and import it on another site, so every site you run gets the same rules. The file holds settings only: no users, credentials or secrets.
+* Allowed methods per role, for example passkeys only for administrators and no email codes.
+* A second factor to finish a password reset, so a reset link alone can't take over an account.
+* A one-time excuse for a single sign-in when someone has lost their device.
+* A two-factor history on each profile, showing when an account was reset or a sign-in was excused, and by whom.
+* Your own wording and sender address for the login code email, plus your own text and CSS on the challenge screen.
+* A choice of where people land after they finish setting up.
+
 == Third-party libraries ==
 
 * QR Code Generator for JavaScript 2.0.4 by Kazuhiko Arase, MIT licensed, bundled unmodified at `assets/js/vendor/qrcode.js` (https://github.com/kazuhikoarase/qrcode-generator). Draws the authenticator QR in the browser.
@@ -84,6 +96,14 @@ Neither contacts an external service.
 4. To require 2FA for other users, open Settings → Sigil and choose the roles and grace period. On a network, that screen is under Network Admin → Settings → Sigil.
 5. If your users do not have dashboard access, create a page containing `[sigil_2fa]` and they can enrol there.
 
+== Screenshots ==
+
+1. The setup wizard walks the first administrator through choosing a method.
+2. The login screen with the "Sign in with a passkey" button.
+3. The two-factor challenge after the password.
+4. The Users screen with a 2FA column showing who has set it up.
+5. Settings → Sigil with role enforcement and the grace period.
+
 == Frequently Asked Questions ==
 
 = What happens if I lose my phone and get locked out? =
@@ -92,7 +112,7 @@ Use one of the backup codes shown when you first set up 2FA. If you did not keep
 
 = Someone keeps guessing my password and now I can't sign in. =
 
-After five wrong passwords, password sign-in for that account pauses for 15 minutes, longer if it keeps happening, up to an hour. A passkey still signs you in during the pause. To reopen it straight away, anyone with server access runs `wp sigil unlock <your-username>`. Add `--ip=<address>` to clear an address that was paused too, and `--challenge` to clear wrong second-factor codes as well. A device you've told Sigil to remember also gets past the pause with the right password. Behind a proxy or CDN every visitor can share the proxy's address, so return the real visitor address from the `sigil_client_ip` filter, and only when your proxy sets it.
+After five wrong passwords, password sign-in for that account pauses for 15 minutes, longer if it keeps happening, up to an hour. You can change all of these numbers under Settings → Sigil → Limit password attempts. A passkey still signs you in during the pause. To reopen it straight away, anyone with server access runs `wp sigil unlock <your-username>`. Add `--ip=<address>` to clear an address that was paused too, and `--challenge` to clear wrong second-factor codes as well. A device you've told Sigil to remember also gets past the pause with the right password. Behind a proxy or CDN every visitor can share the proxy's address, so return the real visitor address from the `sigil_client_ip` filter, and only when your proxy sets it.
 
 = Does the plugin require an external account or service? =
 
@@ -123,6 +143,11 @@ Yes. Sigil imports from Two Factor (including passkeys from the WebAuthn Provide
 Yes. Settings → Sigil lets you pick exactly which roles are required, and set a grace period so people are prompted to enrol rather than locked out immediately.
 
 == Changelog ==
+
+= 0.5.8 =
+* New: set how many wrong passwords pause an account or an IP address, and how long the pauses last, under Settings → Sigil. The `sigil_password_limits` filter still works and takes priority.
+* New: translations for German, Spanish, French, Italian, Japanese, Dutch, Brazilian Portuguese and European Portuguese ship with the plugin.
+* Fixed: the Two-Factor Authentication screen showed a PHP deprecation notice to people who can't list users, such as editors, on PHP 8.1 and later.
 
 = 0.5.7 =
 * Improved: a cleaner, more compact layout for the review request on the Dashboard.
